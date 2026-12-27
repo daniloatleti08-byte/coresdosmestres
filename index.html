@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cores dos Mestres — 100 fichas de quadros famosos para colorir pelos números</title>
+  <meta name="description" content="Coleção digital em PDF A4 com 100 fichas de quadros célebres do mundo e do Brasil. Desenho numerado de 1 a 8, legenda de cores, retrato do artista, história curta e curiosidades. Para crianças de 4 a 10 anos.">
+  <meta property="og:title" content="Cores dos Mestres — 100 quadros famosos para recriar em casa">
+  <meta property="og:description" content="Troque uma tarde de tela por arte de verdade na mesa da sala. 65 obras do mundo e 35 brasileiras em fichas A4 prontas para imprimir.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/capa-cores-dos-mestres.jpg">
+  <meta name="theme-color" content="#16233B">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#F7F1E3;--paper-deep:#EDE4D0;--card:#FFFDF8;--ink:#16233B;--ink-soft:#3B4962;--muted:#586375;--ochre:#C4861C;--ochre-ink:#8C5B06;--ochre-light:#F1D392;--terra:#B3472F;--terra-hover:#943721;--gold:#B4924A;--gold-soft:rgba(180,146,74,.34);--border:rgba(22,35,59,.13);--sh-sm:0 4px 14px rgba(22,35,59,.06);--sh-md:0 12px 30px rgba(22,35,59,.10);--sh-lg:0 22px 48px rgba(22,35,59,.16);--r-sm:10px;--r-md:16px;--r-lg:22px;--fd:'Fraunces',Georgia,serif;--fb:'Source Sans 3',system-ui,sans-serif;--max:1120px}
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;font-size:16px;-webkit-text-size-adjust:100%}
+    body{margin:0;font:400 1rem/1.6 var(--fb);color:var(--ink);background:var(--paper);background-image:radial-gradient(rgba(22,35,59,.032) .75px,transparent .75px),radial-gradient(rgba(180,146,74,.045) .75px,transparent .75px);background-size:26px 26px,41px 41px;background-position:0 0,13px 17px;overflow-x:hidden}
+    img{display:block;max-width:100%;height:auto}
+    a{color:inherit}
+    button{font-family:inherit}
+    :focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+    .wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:20px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ochre-ink);margin:0 0 12px}
+    .eyebrow::before{content:"";width:22px;height:1.5px;background:var(--gold)}
+    h1,h2,h3{font-family:var(--fd);font-optical-sizing:auto;line-height:1.15;color:var(--ink);margin:0}
+    h1{font-size:clamp(2rem,5.2vw,3.3rem);font-weight:600;letter-spacing:-.02em}
+    h1 em,h2 em{font-style:italic;color:var(--terra);font-weight:500}
+    h2{font-size:clamp(1.65rem,3.6vw,2.45rem);font-weight:600;letter-spacing:-.015em}
+    h3{font-size:clamp(1.15rem,2vw,1.35rem);font-weight:600}
+    .lead{font-size:clamp(1.03rem,1.8vw,1.16rem);color:var(--ink-soft);line-height:1.6;max-width:58ch;margin:14px 0 0}
+    .sec{padding-block:clamp(54px,7vw,86px)}
+    .sec-alt{background:var(--paper-deep);border-block:1px solid var(--border)}
+    .sec-head{text-align:center;max-width:680px;margin:0 auto clamp(28px,4.5vw,46px)}
+    .sec-head .eyebrow{justify-content:center}
+    .sec-head .eyebrow::after{content:"";width:22px;height:1.5px;background:var(--gold)}
+    .sec-head .lead{margin-inline:auto}
+
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:13px 26px;border-radius:999px;font-size:1rem;font-weight:700;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:.2s ease;text-align:center;line-height:1.25}
+    .btn-pri{background:var(--terra);color:#FFFDF8;box-shadow:0 8px 20px rgba(179,71,47,.28)}
+    .btn-pri:hover{background:var(--terra-hover);transform:translateY(-2px);box-shadow:0 12px 26px rgba(179,71,47,.34)}
+    .btn-sec{background:var(--card);color:var(--ink);border-color:var(--gold)}
+    .btn-sec:hover{background:#F4EBD6;transform:translateY(-1px)}
+    .btn-out{background:transparent;color:var(--ink);border-color:rgba(22,35,59,.3)}
+    .btn-out:hover{border-color:var(--ink);background:rgba(22,35,59,.04)}
+    .btn-full{width:100%}
+
+    .topbar{background:var(--ink);color:#F7F1E3;border-bottom:1px solid rgba(180,146,74,.55);font-size:.875rem}
+    .topbar-in{min-height:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 14px;padding-block:6px;text-align:center}
+    .topbar a{color:var(--ochre-light);font-weight:700;text-underline-offset:3px;padding:4px 2px;white-space:nowrap}
+
+    .hd{position:sticky;top:0;z-index:40;background:rgba(247,241,227,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+    .hd-in{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px}
+    .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:700 1.2rem var(--fd);letter-spacing:-.01em}
+    .nav{display:none;align-items:center;gap:22px;font-size:.95rem;font-weight:600;color:var(--ink-soft)}
+    .nav a{text-decoration:none}
+    .nav a:hover{color:var(--terra)}
+    .hd-cta{min-height:44px;padding:8px 18px;font-size:.92rem}
+
+    .hero{padding-block:clamp(30px,5vw,66px) clamp(44px,6vw,74px);overflow-x:clip}
+    .hero-grid{display:grid;gap:34px;align-items:center}
+    .hero-copy{max-width:600px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+    .hero-proof{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 14px;margin:22px 0 0;padding:18px 0 0;border-top:1px solid var(--border);list-style:none}
+    .hero-proof li{display:flex;align-items:flex-start;gap:8px;font-size:.92rem;font-weight:600;color:var(--ink-soft);line-height:1.35}
+    .hero-proof svg{flex-shrink:0;margin-top:2px;color:var(--ochre-ink)}
+
+    .hero-vis{position:relative;display:flex;justify-content:center;align-items:center;padding:16px 6px 26px;min-height:300px}
+    .hero-frame{position:relative;width:100%;max-width:460px;aspect-ratio:4/3.45;background:linear-gradient(145deg,#FBF6EA,#E7DBC2);border:1px solid var(--gold);border-radius:var(--r-lg);box-shadow:inset 0 0 0 10px rgba(255,253,248,.55),var(--sh-md)}
+    .fan{position:absolute;margin:0;background:var(--card);border:1px solid rgba(180,146,74,.55);border-radius:10px;padding:7px 7px 24px;box-shadow:var(--sh-lg);transition:transform .35s ease}
+    .fan img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:5px;background:var(--paper-deep)}
+    .fan span{display:block;margin-top:6px;font:600 .72rem var(--fd);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .f1{width:42%;top:9%;left:3%;transform:rotate(-9deg);z-index:1}
+    .f2{width:42%;top:7%;right:3%;transform:rotate(8deg);z-index:2}
+    .f3{width:41%;bottom:6%;left:5%;transform:rotate(-5deg);z-index:3}
+    .f4{width:41%;bottom:8%;right:4%;transform:rotate(6deg);z-index:4}
+    .fc{width:50%;top:50%;left:50%;transform:translate(-50%,-52%) rotate(-1.5deg);z-index:5;padding:9px 9px 28px;border:1.5px solid var(--gold)}
+    .fc span{font-size:.8rem}
+    .hero-frame:hover .fc{transform:translate(-50%,-55%) rotate(0) scale(1.03)}
+    .hero-tag{position:absolute;bottom:-14px;left:50%;transform:translateX(-50%);z-index:6;background:var(--ink);color:var(--ochre-light);font-size:.78rem;font-weight:700;letter-spacing:.04em;padding:6px 14px;border-radius:999px;border:1px solid var(--gold);white-space:nowrap;box-shadow:var(--sh-sm)}
+
+    .anat-card{background:var(--card);border:1px solid var(--gold);border-radius:var(--r-lg);padding:clamp(18px,3.5vw,34px);box-shadow:var(--sh-md)}
+    .anat-grid{display:grid;gap:26px;align-items:start}
+    .sheet-mock{background:#FFFDF8;border:1.5px solid var(--border);border-radius:var(--r-md);padding:16px;box-shadow:var(--sh-sm)}
+    .sheet-hd{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1.5px solid var(--ink);padding-bottom:10px;margin-bottom:12px;font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+    .sheet-badge{background:var(--ochre-light);color:var(--ink);padding:3px 9px;border-radius:999px;font-size:.74rem}
+    .slot{position:relative;border-radius:var(--r-sm);overflow:hidden;border:1px dashed var(--gold);background:#FAF6EC;aspect-ratio:4/3}
+    .slot img{width:100%;height:100%;object-fit:cover}
+    .slot.bw img{filter:grayscale(100%) contrast(1.45) brightness(1.18);opacity:.92}
+    .ph-tag{position:absolute;top:10px;left:10px;background:rgba(22,35,59,.88);color:var(--ochre-light);font-size:.7rem;font-weight:700;letter-spacing:.04em;padding:4px 9px;border-radius:6px}
+    .legend{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin-top:12px}
+    .sw{display:flex;align-items:center;gap:5px;font-size:.78rem;font-weight:600;color:var(--ink-soft);background:var(--paper);border:1px solid var(--border);border-radius:8px;padding:4px 6px}
+    .sw i{width:18px;height:18px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-size:.66rem;font-weight:700;color:#FFF;flex-shrink:0;border:1px solid rgba(22,35,59,.16)}
+    .sw i.dk{color:var(--ink)}
+    .artist-box{display:grid;grid-template-columns:62px 1fr;gap:12px;align-items:center;background:var(--paper);border-left:3px solid var(--ochre);border-radius:0 var(--r-sm) var(--r-sm) 0;padding:12px;margin-top:14px}
+    .portrait-slot{width:62px;height:62px;border-radius:50%;border:1.5px dashed var(--gold);background:var(--paper-deep);display:flex;align-items:center;justify-content:center;color:var(--ink-soft);font-size:.64rem;font-weight:700;text-align:center;line-height:1.15;padding:4px}
+    .calls{display:grid;gap:10px;margin:16px 0 0;padding:0;list-style:none}
+    .calls li{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--border);border-radius:var(--r-sm);padding:11px 13px}
+    .cnum{width:25px;height:25px;border-radius:50%;background:var(--ink);color:var(--ochre-light);font-size:.8rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+    .calls strong{display:block;font-size:.96rem}
+    .calls span{font-size:.9rem;color:var(--ink-soft)}
+    .ba{margin-top:28px;padding-top:24px;border-top:1px solid var(--border)}
+    .ba-hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 14px;margin-bottom:14px}
+    .ba-grid{display:grid;gap:14px;align-items:center}
+    .ba-card{background:var(--paper);border:1px solid var(--border);border-radius:var(--r-md);padding:12px}
+    .ba-lbl{display:inline-block;font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:4px 10px;border-radius:999px;margin-bottom:9px;background:var(--ink);color:#FFFDF8}
+    .ba-lbl.after{background:var(--terra)}
+    .ba-arr{display:flex;align-items:center;justify-content:center;color:var(--ochre-ink)}
+    .ba-arr svg{transform:rotate(90deg)}
+
+    .steps{display:grid;gap:18px}
+    .step{background:var(--card);border:1px solid var(--border);border-radius:var(--r-md);padding:24px 22px;box-shadow:var(--sh-sm);transition:transform .22s ease,box-shadow .22s ease}
+    .step:hover{transform:translateY(-3px);box-shadow:var(--sh-md)}
+    .step-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
+    .s-ico{width:50px;height:50px;border-radius:14px;background:rgba(196,134,28,.14);border:1px solid var(--gold-soft);display:inline-flex;align-items:center;justify-content:center;color:var(--ink)}
+    .s-num{font:600 2rem/1 var(--fd);color:rgba(22,35,59,.18)}
+    .step p{margin:9px 0 0;color:var(--ink-soft)}
+
+    .tracks{display:grid;gap:20px}
+    .track{border-radius:var(--r-lg);padding:clamp(24px,4vw,36px);border:1px solid var(--gold);box-shadow:var(--sh-md)}
+    .t-lt{background:var(--card)}
+    .t-dk{background:var(--ink);color:#F7F1E3}
+    .t-dk h3{color:#FFFDF8}
+    .t-pill{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:12px}
+    .t-lt .t-pill{background:rgba(179,71,47,.11);color:var(--terra)}
+    .t-dk .t-pill{background:rgba(241,211,146,.18);color:var(--ochre-light)}
+    .t-list{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+    .t-list li{display:flex;gap:10px;align-items:flex-start;font-size:.97rem}
+    .t-lt .t-list li{color:var(--ink-soft)}
+    .t-dk .t-list li{color:#E8DFCA}
+    .t-list svg{flex-shrink:0;margin-top:4px}
+    .t-lt .t-list svg{color:var(--terra)}
+    .t-dk .t-list svg{color:var(--ochre-light)}
+
+    .filters{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:24px}
+    .fbtn{min-height:44px;padding:9px 18px;border-radius:999px;border:1.5px solid var(--border);background:var(--card);color:var(--ink);font-size:.94rem;font-weight:700;cursor:pointer;transition:.18s ease}
+    .fbtn:hover{border-color:var(--gold)}
+    .fbtn[aria-pressed="true"]{background:var(--ink);color:#FFFDF8;border-color:var(--ink)}
+    .gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+    .acard{background:var(--card);border:1px solid var(--border);border-radius:var(--r-sm);overflow:hidden;padding:0;text-align:left;cursor:pointer;box-shadow:var(--sh-sm);transition:transform .22s ease,border-color .22s ease}
+    .acard:hover{transform:translateY(-3px);border-color:var(--gold)}
+    .athumb{position:relative;overflow:hidden;aspect-ratio:4/3;background:var(--paper-deep)}
+    .athumb img{width:100%;height:100%;object-fit:cover;transition:transform .32s ease}
+    .acard:hover .athumb img{transform:scale(1.05)}
+    .orig{position:absolute;top:8px;right:8px;font-size:.68rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 8px;border-radius:999px;background:rgba(22,35,59,.85);color:#FFFDF8}
+    .orig.br{background:rgba(179,71,47,.92)}
+    .ameta{padding:10px 11px 12px}
+    .atitle{display:block;font:600 .94rem/1.25 var(--fd);color:var(--ink)}
+    .aart{display:block;font-size:.82rem;color:var(--muted);margin-top:2px}
+    .gal-act{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:26px}
+    .gal-cnt{font-size:.9rem;color:var(--muted);margin:0}
+    .strip-wrap{margin-top:36px;padding-top:24px;border-top:1px solid var(--border)}
+    .strip-ttl{font:600 1.08rem var(--fd);margin:0 0 12px;text-align:center}
+    .strip{display:flex;gap:12px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+    .scard{flex:0 0 205px;scroll-snap-align:start;background:var(--card);border:1px solid var(--border);border-radius:var(--r-sm);padding:8px;text-align:center;font-size:.82rem;font-weight:600;color:var(--ink-soft)}
+    .scard img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;margin-bottom:6px;background:var(--paper-deep)}
+
+    .cmp-wrap{background:var(--card);border:1px solid var(--gold);border-radius:var(--r-lg);overflow-x:auto;box-shadow:var(--sh-md)}
+    .cmp{width:100%;border-collapse:collapse;text-align:left;min-width:480px}
+    .cmp th,.cmp td{padding:14px 16px;border-bottom:1px solid var(--border);vertical-align:top;font-size:.95rem}
+    .cmp thead th{background:var(--ink);color:#FFFDF8;font:600 1rem var(--fd)}
+    .cmp thead th.hi{background:var(--terra)}
+    .cmp tbody tr:last-child td{border-bottom:none}
+    .cmp td.crit{font-weight:700;width:27%;background:rgba(237,228,208,.35)}
+    .cmp td.hi{background:rgba(196,134,28,.08);font-weight:600}
+
+    .grp-hd{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;margin:30px 0 14px;padding-bottom:9px;border-bottom:1.5px solid var(--gold-soft)}
+    .grp-hd:first-of-type{margin-top:0}
+    .grp-bdg{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--ochre-ink);background:rgba(196,134,28,.14);padding:4px 10px;border-radius:999px}
+    .bgrid{display:grid;gap:13px}
+    .bcard{background:var(--card);border:1px solid var(--border);border-radius:var(--r-md);padding:16px;display:flex;gap:13px;align-items:flex-start;box-shadow:var(--sh-sm);transition:transform .2s ease,border-color .2s ease}
+    .bcard:hover{transform:translateY(-2px);border-color:var(--gold)}
+    .bico{width:40px;height:40px;border-radius:11px;background:var(--paper);border:1px solid var(--gold-soft);display:inline-flex;align-items:center;justify-content:center;color:var(--terra);flex-shrink:0}
+    .bbody{flex:1;min-width:0}
+    .btop{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 10px}
+    .bname{font:600 1.04rem var(--fd);color:var(--ink)}
+    .bprice{font-size:.88rem;font-weight:700;color:var(--muted);white-space:nowrap}
+    .bdesc{margin:4px 0 0;font-size:.93rem;color:var(--ink-soft);line-height:1.45}
+    .bnote{display:inline-block;margin-top:5px;font-size:.82rem;font-weight:600;color:var(--ochre-ink)}
+    .bsum{margin-top:26px;background:var(--ink);color:#F7F1E3;border:1px solid var(--gold);border-radius:var(--r-md);padding:18px 20px;text-align:center}
+    .bsum p{margin:0;font-size:1rem}
+    .bsum strong{color:var(--ochre-light)}
+
+    .pcmp{max-width:780px;margin:0 auto 30px;background:var(--card);border:1px solid var(--border);border-radius:var(--r-md);overflow-x:auto;box-shadow:var(--sh-sm)}
+    .pcmp table{width:100%;border-collapse:collapse;min-width:440px}
+    .pcmp th,.pcmp td{padding:11px 14px;border-bottom:1px solid var(--border);font-size:.92rem;text-align:center}
+    .pcmp th:first-child,.pcmp td:first-child{text-align:left;font-weight:600}
+    .pcmp thead th{background:var(--paper-deep);font:600 .97rem var(--fd)}
+    .pcmp tbody tr:last-child td{border-bottom:none}
+    .cy{color:var(--terra);font-weight:700}
+    .cn{color:#8E94A0}
+    .plans{display:grid;gap:24px;max-width:900px;margin-inline:auto}
+    .plan{position:relative;background:var(--card);border:1.5px solid var(--border);border-radius:var(--r-lg);padding:28px 22px 26px;display:flex;flex-direction:column;box-shadow:var(--sh-sm)}
+    .plan.feat{border:2px solid var(--gold);box-shadow:var(--sh-lg);background:linear-gradient(180deg,#FFFDF8,#FBF4E4)}
+    .ribbon{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--ochre-light);border:1px solid var(--gold);font-size:.76rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:5px 14px;border-radius:999px;white-space:nowrap}
+    .pname{font:600 1.42rem var(--fd)}
+    .psub{color:var(--ink-soft);font-size:.95rem;margin:4px 0 16px}
+    .prow{display:flex;align-items:baseline;gap:6px;margin-bottom:4px}
+    .pcur{font-size:1.2rem;font-weight:700}
+    .pamt{font:700 3rem/1 var(--fd)}
+    .plan.feat .pamt{color:var(--terra)}
+    .pref{font-size:.88rem;color:var(--muted);margin:0 0 16px}
+    .pfeat{list-style:none;margin:0 0 22px;padding:16px 0 0;border-top:1px solid var(--border);display:grid;gap:10px;flex:1}
+    .pfeat li{display:flex;gap:9px;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+    .pfeat svg{flex-shrink:0;margin-top:4px;color:var(--terra)}
+    .pnote{font-size:.82rem;color:var(--muted);text-align:center;margin:10px 0 0}
+
+    .trust{background:var(--ink);color:#F7F1E3;border:1.5px solid var(--gold);border-radius:var(--r-lg);padding:clamp(26px,4.5vw,42px);display:grid;gap:22px;align-items:center;box-shadow:var(--sh-lg)}
+    .tseal{display:flex;justify-content:center}
+    .trust h2{color:#FFFDF8}
+    .trust p{color:#E8DFCA;margin:10px 0 0;max-width:60ch}
+    .tmeta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:.9rem;font-weight:600;color:var(--ochre-light)}
+
+    .fit{display:grid;gap:18px}
+    .fcard{background:var(--card);border:1px solid var(--border);border-radius:var(--r-md);padding:24px 22px;box-shadow:var(--sh-sm)}
+    .fcard.yes{border-top:4px solid var(--ochre)}
+    .fcard.no{border-top:4px solid var(--ink-soft)}
+    .flist{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
+    .flist li{display:flex;gap:10px;align-items:flex-start;color:var(--ink-soft);font-size:.96rem}
+    .flist svg{flex-shrink:0;margin-top:4px}
+    .fcard.yes svg{color:var(--ochre-ink)}
+    .fcard.no svg{color:var(--muted)}
+
+    .faqs{max-width:780px;margin-inline:auto;display:grid;gap:11px}
+    .fq{background:var(--card);border:1px solid var(--border);border-radius:var(--r-md);box-shadow:var(--sh-sm);overflow:hidden}
+    .fq[open]{border-color:var(--gold)}
+    .fq summary{list-style:none;cursor:pointer;padding:16px 18px;font:600 1.05rem var(--fd);display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px}
+    .fq summary::-webkit-details-marker{display:none}
+    .fplus{width:22px;height:22px;flex-shrink:0;color:var(--terra);transition:transform .2s ease}
+    .fq[open] .fplus{transform:rotate(45deg)}
+    .fq-a{padding:12px 18px 16px;color:var(--ink-soft);font-size:.97rem;line-height:1.58;border-top:1px solid rgba(22,35,59,.06)}
+
+    .final{background:linear-gradient(155deg,#16233B,#203150);color:#F7F1E3;text-align:center;padding-block:clamp(54px,7vw,82px);border-top:2px solid var(--gold)}
+    .final h2{color:#FFFDF8;max-width:22ch;margin-inline:auto}
+    .final p{color:#E8DFCA;max-width:52ch;margin:14px auto 24px;font-size:1.05rem}
+    .ft{background:#101A2C;color:#C7CEE0;padding-block:34px 96px;font-size:.9rem}
+    .ft-in{display:grid;gap:14px;text-align:center}
+    .ft-brand{font:600 1.15rem var(--fd);color:#FFFDF8}
+    .ft-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px}
+    .ft-links a{color:var(--ochre-light);text-underline-offset:3px}
+    .ft-leg{color:#AEB7CA;font-size:.84rem;margin:0}
+
+    .sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:45;transform:translateY(140%);opacity:0;pointer-events:none;transition:.26s ease}
+    .sticky.on{transform:translateY(0);opacity:1;pointer-events:auto}
+    .sticky a{width:100%;box-shadow:0 12px 30px rgba(22,35,59,.34)}
+
+    .lb{position:fixed;inset:0;z-index:60;background:rgba(16,26,44,.82);display:none;align-items:center;justify-content:center;padding:18px}
+    .lb.on{display:flex}
+    .lb-box{background:var(--card);border:1.5px solid var(--gold);border-radius:var(--r-lg);max-width:540px;width:100%;padding:16px;position:relative;box-shadow:var(--sh-lg)}
+    .lb-x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:var(--paper);color:var(--ink);font-size:1.4rem;cursor:pointer;display:flex;align-items:center;justify-content:center}
+    .lb-box img{width:100%;max-height:60vh;object-fit:contain;border-radius:var(--r-sm);background:var(--paper-deep)}
+    .lb-info{margin-top:12px;text-align:center}
+    .lb-info p{margin:3px 0 0;color:var(--muted);font-size:.94rem}
+
+    .rev{opacity:0;transform:translateY(15px);transition:opacity .5s ease,transform .5s ease}
+    .rev.in{opacity:1;transform:none}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rev{opacity:1;transform:none;transition:none}.fan,.btn,.acard,.athumb img,.step,.bcard,.sticky{transition:none}}
+    @media(min-width:640px){.wrap{padding-inline:28px}.gal{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.fit{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-proof{grid-template-columns:repeat(2,auto);justify-content:start;gap:10px 24px}.ba-grid{grid-template-columns:1fr 44px 1fr}.ba-arr svg{transform:none}}
+    @media(min-width:768px){.nav{display:flex}.steps{grid-template-columns:repeat(3,minmax(0,1fr))}.tracks{grid-template-columns:repeat(2,minmax(0,1fr))}.plans{grid-template-columns:repeat(2,minmax(0,1fr))}.trust{grid-template-columns:144px 1fr}.anat-grid{grid-template-columns:1.05fr .95fr;gap:30px}.sticky{display:none}.ft{padding-bottom:38px}}
+    @media(min-width:960px){.hero-grid{grid-template-columns:1.08fr .92fr;gap:42px}.gal{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  </style>
+</head>
+<body>
+
+  <!-- 1. Barra superior -->
+  <div class="topbar">
+    <div class="wrap topbar-in">
+      <span>Arquivo digital chega no seu e-mail · Pagamento único</span>
+      <a href="#planos">Ver planos</a>
+    </div>
+  </div>
+
+  <!-- Cabeçalho -->
+  <header class="hd">
+    <div class="wrap hd-in">
+      <a href="#inicio" class="brand" aria-label="Cores dos Mestres — início">
+        <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="28" height="28" rx="8" fill="#16233B" stroke="#B4924A" stroke-width="1.5"/>
+          <circle cx="11.5" cy="12.5" r="3.4" fill="#E6B85C"/>
+          <circle cx="20.5" cy="12.5" r="3.4" fill="#B3472F"/>
+          <circle cx="16" cy="20.5" r="3.4" fill="#F7F1E3"/>
+        </svg>
+        <span>Cores dos Mestres</span>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#ficha">Por dentro</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#colecao">Coleção</a>
+        <a href="#bonus">Kit e extras</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+      <a href="#planos" class="btn btn-pri hd-cta">Ver planos</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- 2. HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Coleção digital · 4 a 10 anos</p>
+          <h1>Troque uma tarde de tela por <em>100 quadros célebres</em> que ganham cor na mesa da sua casa.</h1>
+          <p class="lead">Cada folha reúne o desenho numerado de 1 a 8 com a legenda de cores, o quadro original para referência, o retrato do artista e uma história curta para ler junto. É imprimir em A4 e começar no ritmo da criança.</p>
+          <div class="hero-actions">
+            <a href="#planos" class="btn btn-pri">Ver os planos a partir de R$ 37</a>
+            <a href="#ficha" class="btn btn-sec">Ver uma ficha por dentro</a>
+          </div>
+          <ul class="hero-proof">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span>100 fichas (65 do mundo · 35 do Brasil)</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg><span>PDF A4 para imprimir em casa</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 5-6 8-6s6.5 2 8 6"/></svg><span>Duas trilhas: 4–6 e 7–10 anos</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span>Garantia de 7 dias · reembolso integral</span></li>
+          </ul>
+        </div>
+        <div class="hero-vis" aria-label="Prévia em leque de fichas da coleção Cores dos Mestres">
+          <div class="hero-frame">
+            <figure class="fan f1"><img src="img/005-grande-onda.jpg" width="400" height="300" alt="A Grande Onda de Kanagawa, de Katsushika Hokusai"><span>Hokusai</span></figure>
+            <figure class="fan f2"><img src="img/001-mona-lisa.jpg" width="400" height="300" alt="Mona Lisa, de Leonardo da Vinci"><span>Da Vinci</span></figure>
+            <figure class="fan f3"><img src="img/066-abaporu.jpg" width="400" height="300" alt="Abaporu, de Tarsila do Amaral"><span>Tarsila</span></figure>
+            <figure class="fan f4"><img src="img/003-girassois.jpg" width="400" height="300" alt="Girassóis, de Vincent van Gogh"><span>Girassóis</span></figure>
+            <figure class="fan fc"><img src="img/002-noite-estrelada.jpg" width="400" height="300" alt="A Noite Estrelada, de Vincent van Gogh"><span>A Noite Estrelada</span></figure>
+            <span class="hero-tag">Números de 1 a 8 · História + Curiosidades</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Ficha por dentro -->
+    <section id="ficha" class="sec sec-alt">
+      <div class="wrap">
+        <div class="sec-head rev">
+          <p class="eyebrow">Por dentro do arquivo</p>
+          <h2>Veja uma ficha completa antes de imprimir</h2>
+          <p class="lead">Cada página combina um guia claro para pintar sem travar com o contexto que transforma o quadro em assunto de família.</p>
+        </div>
+
+        <div class="anat-card rev">
+          <div class="anat-grid">
+            <div class="sheet-mock">
+              <div class="sheet-hd"><span>Ficha #003 · Girassóis</span><span class="sheet-badge">Vincent van Gogh</span></div>
+              <div class="slot bw">
+                <img src="img/003-girassois.jpg" width="520" height="390" loading="lazy" alt="Área numerada para colorir da ficha Girassóis">
+                <span class="ph-tag">[IMAGEM FICHA NUMERADA]</span>
+              </div>
+              <div class="legend" aria-label="Exemplo de legenda numerada de 1 a 8">
+                <div class="sw"><i style="background:#E6B83C" class="dk">1</i>Amarelo</div>
+                <div class="sw"><i style="background:#D9822B">2</i>Ocre</div>
+                <div class="sw"><i style="background:#8C5B06">3</i>Marrom</div>
+                <div class="sw"><i style="background:#567D46">4</i>Verde</div>
+                <div class="sw"><i style="background:#B3472F">5</i>Terracota</div>
+                <div class="sw"><i style="background:#F2E3B3" class="dk">6</i>Creme</div>
+                <div class="sw"><i style="background:#4A778F">7</i>Azul</div>
+                <div class="sw"><i style="background:#2A3447">8</i>Sombra</div>
+              </div>
+            </div>
+            <div>
+              <div class="slot">
+                <img src="img/003-girassois.jpg" width="520" height="390" loading="lazy" alt="Quadro original Girassóis, de Vincent van Gogh">
+              </div>
+              <div class="artist-box">
+                <div class="portrait-slot">Retrato na ficha</div>
+                <div>
+                  <strong style="display:block;font-size:.95rem">Retrato do artista + história curta</strong>
+                  <span style="font-size:.9rem;color:var(--ink-soft)">Texto feito para criança acompanhar sem cansar, somado a fatos curiosos sobre a pintura e quem a criou.</span>
+                </div>
+              </div>
+              <ul class="calls">
+                <li><span class="cnum">1</span><div><strong>Desenho pronto e numerado de 1 a 8</strong><span>Dá segurança imediata para quem costuma dizer “não sei desenhar”.</span></div></li>
+                <li><span class="cnum">2</span><div><strong>Legenda de cores clara em cada ficha</strong><span>Funciona com lápis de cor, giz de cera ou canetinha.</span></div></li>
+                <li><span class="cnum">3</span><div><strong>Quadro original para comparar</strong><span>A criança observa luz e sombra e percebe o valor da própria versão.</span></div></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="ba">
+            <div class="ba-hd">
+              <h3>Da folha em branco à obra colorida</h3>
+              <span style="font-size:.88rem;color:var(--muted)">Exemplo: <strong>#071 · Abacaxi, Melancias e Outras Frutas</strong> (Albert Eckhout)</span>
+            </div>
+            <div class="ba-grid">
+              <div class="ba-card">
+                <span class="ba-lbl">Antes · Folha numerada</span>
+                <div class="slot bw">
+                  <img src="img/antes-depois-branco.jpg" data-fb="img/071-abacaxi-melancias-e-outras-frutas.jpg" width="460" height="345" loading="lazy" alt="Antes: desenho em branco numerado pronto para imprimir">
+                  <span class="ph-tag">[IMAGEM ANTES/DEPOIS]</span>
+                </div>
+              </div>
+              <div class="ba-arr" aria-hidden="true">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              </div>
+              <div class="ba-card">
+                <span class="ba-lbl after">Depois · Versão colorida</span>
+                <div class="slot">
+                  <img src="img/071-abacaxi-melancias-e-outras-frutas.jpg" width="460" height="345" loading="lazy" alt="Depois: versão colorida da obra Abacaxi, Melancias e Outras Frutas">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Como funciona -->
+    <section id="como-funciona" class="sec">
+      <div class="wrap">
+        <div class="sec-head rev">
+          <p class="eyebrow">Simples de verdade</p>
+          <h2>Do e-mail para a mesa em três passos</h2>
+          <p class="lead">Sem espera de correio, sem frete e sem precisar comprar papel especial para começar.</p>
+        </div>
+        <div class="steps">
+          <article class="step rev">
+            <div class="step-top"><span class="s-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span><span class="s-num">01</span></div>
+            <h3>Receba no seu e-mail</h3>
+            <p>Confirmado o pagamento, o link com os arquivos em PDF chega na sua caixa de entrada. É pagamento único: salvou, fica seu para sempre.</p>
+          </article>
+          <article class="step rev">
+            <div class="step-top"><span class="s-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></span><span class="s-num">02</span></div>
+            <h3>Imprima a folha do dia</h3>
+            <p>Escolha um quadro entre os 100 e imprima em A4 comum. Errou a cor, rasgou ou outro irmão pediu igual? Imprima uma cópia nova na hora.</p>
+          </article>
+          <article class="step rev">
+            <div class="step-top"><span class="s-ico" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3zM15 5l4 4"/></svg></span><span class="s-num">03</span></div>
+            <h3>Pinte e leia a história</h3>
+            <p>Separe os lápis da legenda de 1 a 8. Enquanto as cores aparecem no papel, a história curta e as curiosidades puxam boas conversas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Trilhas por idade -->
+    <section class="sec sec-alt">
+      <div class="wrap">
+        <div class="sec-head rev">
+          <p class="eyebrow">Acompanha o crescimento</p>
+          <h2>A mesma coleção serve em duas fases diferentes</h2>
+          <p class="lead">O jeito de usar muda conforme a criança ganha firmeza na mão e autonomia na leitura.</p>
+        </div>
+        <div class="tracks">
+          <article class="track t-lt rev">
+            <span class="t-pill">4 a 6 anos · Pintar com companhia</span>
+            <h3>Momento junto na mesa</h3>
+            <p style="color:var(--ink-soft);margin:8px 0 0">Ideal para sentar lado a lado depois da escola, nos fins de semana ou em tardes de chuva.</p>
+            <ul class="t-list">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>O adulto lê a história curta e as curiosidades em voz alta.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Juntos, vocês acham os números de 1 a 8 e separam cada lápis.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>A legenda guia sem frustração e cria um ritual gostoso sem telas.</span></li>
+            </ul>
+          </article>
+          <article class="track t-dk rev">
+            <span class="t-pill">7 a 10 anos · Autonomia total</span>
+            <h3>Um ateliê só dela</h3>
+            <p style="color:#E8DFCA;margin:8px 0 0">Quando a criança já lê e gosta de conduzir o próprio projeto do começo ao fim.</p>
+            <ul class="t-list">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Escolhe o quadro e lê sozinha a biografia curta e os fatos curiosos.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Observa a obra original para testar sombras, misturas e pressão do lápis.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Organiza a própria pasta com Van Gogh, Hokusai, Tarsila e Portinari.</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Galeria da coleção -->
+    <section id="colecao" class="sec">
+      <div class="wrap">
+        <div class="sec-head rev">
+          <p class="eyebrow">Acervo completo</p>
+          <h2>65 obras do mundo + 35 brasileiras em um só lugar</h2>
+          <p class="lead">Filtre abaixo e toque em qualquer quadro para ampliar. A página carrega rápido mostrando uma curadoria inicial e libera todas as 100 quando você quiser.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filtrar obras por origem">
+          <button type="button" class="fbtn" data-f="all" aria-pressed="true">Todas (100)</button>
+          <button type="button" class="fbtn" data-f="mundo" aria-pressed="false">Mundo (65)</button>
+          <button type="button" class="fbtn" data-f="brasil" aria-pressed="false">Brasil (35)</button>
+        </div>
+        <div id="gal" class="gal" aria-live="polite"></div>
+        <div class="gal-act">
+          <p id="gal-cnt" class="gal-cnt"></p>
+          <button type="button" id="gal-tog" class="btn btn-sec">Ver as 100 fichas</button>
+        </div>
+        <div class="strip-wrap rev">
+          <p class="strip-ttl">Visão geral das 5 séries (001 a 100)</p>
+          <div class="strip" aria-label="Grades de prévia das 100 obras">
+            <div class="scard"><img src="img/grade-previa-01-obras-001-020.jpg" width="205" height="154" loading="lazy" alt="Grade das fichas 001 a 020"><span>Fichas 001 a 020</span></div>
+            <div class="scard"><img src="img/grade-previa-02-obras-021-040.jpg" width="205" height="154" loading="lazy" alt="Grade das fichas 021 a 040"><span>Fichas 021 a 040</span></div>
+            <div class="scard"><img src="img/grade-previa-03-obras-041-060.jpg" width="205" height="154" loading="lazy" alt="Grade das fichas 041 a 060"><span>Fichas 041 a 060</span></div>
+            <div class="scard"><img src="img/grade-previa-04-obras-061-080.jpg" width="205" height="154" loading="lazy" alt="Grade das fichas 061 a 080"><span>Fichas 061 a 080</span></div>
+            <div class="scard"><img src="img/grade-previa-05-obras-081-100.jpg" width="205" height="154" loading="lazy" alt="Grade das fichas 081 a 100"><span>Fichas 081 a 100</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Comparação honesta -->
+    <section class="sec sec-alt">
+      <div class="wrap">
+        <div class="sec-head rev">
+          <p class="eyebrow">Comparação direta</p>
+          <h2>Caderno de colorir comum × Cores dos Mestres</h2>
+          <p class="lead">Cada um tem seu papel. Veja a diferença prática na mesa da sua casa.</p>
+        </div>
+        <div class="cmp-wrap rev">
+          <table class="cmp">
+            <thead><tr><th scope="col">O que muda</th><th scope="col">Caderno comum</th><th scope="col" class="hi">Cores dos Mestres</th></tr></thead>
+            <tbody>
+              <tr><td class="crit">O que a criança pinta</td><td>Personagens de desenho e cenas repetidas.</td><td class="hi">Arte de verdade: 100 quadros históricos do mundo e do Brasil.</td></tr>
+              <tr><td class="crit">O que vem na folha</td><td>Apenas contorno em preto e branco, sem contexto.</td><td class="hi">Desenho numerado (1 a 8), legenda, quadro original, retrato, história curta e curiosidades.</td></tr>
+              <tr><td class="crit">Se errar ou rasgar</td><td>Acabou a folha e não há outra igual.</td><td class="hi">É PDF: basta imprimir de novo quantas vezes quiser.</td></tr>
+              <tr><td class="crit">Depois de terminar</td><td>Fecha na gaveta e vira assunto encerrado.</td><td class="hi">Os artistas viram assunto em família e a folha pode ir para a parede.</td></tr>
+              <tr><td class="crit">Irmãos ou turma</td><td>Precisa comprar um livro físico para cada criança.</td><td class="hi">Imprime cópias para diferentes idades ou para a sala inteira.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Kit de atividades + Extras -->
+    <section id="bonus" class="sec">
+      <div class="wrap">
+        <div class="sec-head rev">
+          <p class="eyebrow">Exclusivo do Kit Completo do Ateliê</p>
+          <h2>7 atividades prontas + 4 extras para a família</h2>
+          <p class="lead">Esses 11 itens acompanham somente o <strong>Kit Completo do Ateliê</strong> (não entram no plano Só as Obras). Valores exibidos como referência individual.</p>
+        </div>
+
+        <div class="grp-hd"><h3>Kit de atividades</h3><span class="grp-bdg">7 itens inclusos</span></div>
+        <div class="bgrid">
+          <article class="bcard rev"><span class="bico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span><div class="bbody"><div class="btop"><span class="bname">Primeira Semana de Arte</span><span class="bprice"><del>R$ 24,90</del></span></div><p class="bdesc">Roteiro de 7 dias com uma proposta simples por tarde para começar sem perder tempo escolhendo.</p></div></article>
+          <article class="bcard rev"><span class="bico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><div class="bbody"><div class="btop"><span class="bname">Olho de Detetive da Arte</span><span class="bprice"><del>R$ 19,90</del></span></div><p class="bdesc">30 missões de observação para descobrir detalhes, cores e objetos escondidos nos quadros.</p></div></article>
+          <article class="bcard rev"><span class="bico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span><div class="bbody"><div class="btop"><span class="bname">Vernissage em Casa</span><span class="bprice"><del>R$ 17,90</del></span></div><p class="bdesc">Convites, plaquinhas e diploma para organizar a exposição da criança no corredor ou na sala.</p></div></article>
+          <article class="bcard rev"><span class="bico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7L3 8m0-5v5h5m4-1v5l3 2"/></svg></span><div class="bbody"><div class="btop"><span class="bname">Calendário dos Mestres</span><span class="bprice"><del>R$ 21,90</del></span></div><p class="bdesc">1 quadro por semana do ano para transformar a pintura em hábito leve da casa.</p></div></article>
+          <article class="bcard rev"><span class="bico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg></span><div class="bbody"><div class="btop"><span class="bname">Recorte e Monte</span><span class="bprice"><del>R$ 16,90</del></span></div><p class="bdesc">10 quebra-cabeças para imprimir, recortar e remontar depois que a pintura terminar.</p></div></article>
+          <article class="bcard rev"><span class="bico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="9" r="5"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg></span><div class="bbody"><div class="btop"><span class="bname">Medalhas do Ateliê</span><span class="bprice"><del>R$ 12,90</del></span></div><p class="bdesc">10 medalhas ilustradas para celebrar cada fase vencida e cada folha concluída.</p></div></article>
+          <article class="bcard rev"><span class="bico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4c-5 0-9 3.5-9 7.5 0 2.6 2 4.5 9 4.5s9-1.9 9-4.5C21 7.5 17 4 12 4zm0 0V2"/></svg></span><div class="bbody"><div class="btop"><span class="bname">Boina do Pintor</span><span class="bprice"><del>R$ 9,90</del></span></div><p class="bdesc">Molde para colorir, recortar e entrar no clima da tarde de pintura.</p></div></article>
+        </div>
+
+        <div class="grp-hd"><h3>Extras para a família</h3><span class="grp-bdg">4 itens inclusos</span></div>
+        <div class="bgrid">
+          <article class="bcard rev"><span class="bico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div class="bbody"><div class="btop"><span class="bname">Pintando Lado a Lado</span><span class="bprice"><del>R$ 22,90</del></span></div><p class="bdesc">Versões adultas sem números para mães, pais ou avós pintarem na mesma mesa.</p></div></article>
+          <article class="bcard rev"><span class="bico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></span><div class="bbody"><div class="btop"><span class="bname">Caderno de Viagem dos Artistas</span><span class="bprice"><del>R$ 14,90</del></span></div><p class="bdesc">15 países para carimbar conforme a criança conclui obras de cada canto do mapa.</p></div></article>
+          <article class="bcard rev"><span class="bico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><div class="bbody"><div class="btop"><span class="bname">Álbum da Coleção</span><span class="bprice"><del>R$ 27,90</del></span></div><p class="bdesc">Capa com o nome da criança para reunir e guardar todas as fichas pintadas.</p></div></article>
+          <article class="bcard rev"><span class="bico" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></span><div class="bbody"><div class="btop"><span class="bname">Retrato no Quadro</span><span class="bprice"><del>R$ 49,90</del></span></div><p class="bdesc">Foto da criança em quadros famosos, feita sob demanda.</p><span class="bnote">Envio da foto e prazo informados nas instruções após a compra.</span></div></article>
+        </div>
+
+        <div class="bsum rev">
+          <p>Soma dos valores de referência dos 11 itens: <strong><del>R$ 239,90</del></strong> (totalizando <strong><del>R$ 276,90</del></strong> com as 100 fichas). No Kit Completo do Ateliê, tudo sai por <strong>R$ 67</strong> em pagamento único.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Planos -->
+    <section id="planos" class="sec sec-alt">
+      <div class="wrap">
+        <div class="sec-head rev">
+          <p class="eyebrow">Escolha seu acesso</p>
+          <h2>Pagamento único. Sem mensalidade.</h2>
+          <p class="lead">Compare os dois planos e escolha o ideal para a sua casa ou turma.</p>
+        </div>
+
+        <div class="pcmp rev">
+          <table>
+            <thead><tr><th scope="col">O que está incluído</th><th scope="col">Só as Obras (R$ 37)</th><th scope="col">Kit Completo do Ateliê (R$ 67)</th></tr></thead>
+            <tbody>
+              <tr><td>100 fichas em PDF A4 (65 mundo + 35 Brasil)</td><td class="cy">✓</td><td class="cy">✓</td></tr>
+              <tr><td>Quadro original, retrato, história curta e curiosidades</td><td class="cy">✓</td><td class="cy">✓</td></tr>
+              <tr><td>Kit de atividades (7 itens)</td><td class="cn">—</td><td class="cy">✓</td></tr>
+              <tr><td>Extras para a família (4 itens, incluindo Retrato no Quadro)</td><td class="cn">—</td><td class="cy">✓</td></tr>
+              <tr><td>Reimpressão livre e garantia de 7 dias</td><td class="cy">✓</td><td class="cy">✓</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="plans">
+          <article class="plan rev">
+            <h3 class="pname">Só as Obras</h3>
+            <p class="psub">Para ir direto às 100 fichas para imprimir e colorir.</p>
+            <div class="prow"><span class="pcur">R$</span><span class="pamt">37</span></div>
+            <p class="pref">Pagamento único · acesso digital</p>
+            <ul class="pfeat">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>100 fichas completas em PDF A4 (65 mundo + 35 Brasil)</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Desenho numerado (1 a 8) e legenda de cores</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Retrato do artista, história curta e curiosidades</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Entrega por e-mail e garantia de 7 dias</span></li>
+            </ul>
+            <a href="[LINK CHECKOUT BASICO]" class="btn btn-out btn-full">Quero Só as Obras — R$ 37</a>
+            <p class="pnote">Pix ou cartão · nada vai pelo correio</p>
+          </article>
+
+          <article class="plan feat rev">
+            <span class="ribbon">Recomendado · Para aproveitar tudo</span>
+            <h3 class="pname">Kit Completo do Ateliê</h3>
+            <p class="psub">As 100 fichas + o kit de 7 atividades + os 4 extras da família.</p>
+            <div class="prow"><span class="pcur">R$</span><span class="pamt">67</span></div>
+            <p class="pref">Soma de referência: <del>R$ 276,90</del> · pagamento único</p>
+            <ul class="pfeat">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Tudo do plano Só as Obras</strong> (100 fichas completas)</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Kit de atividades (7 itens):</strong> Primeira Semana, Olho de Detetive, Vernissage em Casa, Calendário, Recorte e Monte, Medalhas e Boina</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Pintando Lado a Lado:</strong> versões adultas sem números</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Caderno de Viagem</strong> (15 países) e <strong>Álbum da Coleção</strong></span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Retrato no Quadro</strong> (sob demanda; prazo informado após a compra)</span></li>
+            </ul>
+            <a href="[LINK CHECKOUT COMPLETO]" class="btn btn-pri btn-full">Quero o Kit Completo — R$ 67</a>
+            <p class="pnote">Pix ou cartão · entrega por e-mail logo após o pagamento</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Garantia -->
+    <section class="sec">
+      <div class="wrap">
+        <div class="trust rev">
+          <div class="tseal" aria-hidden="true">
+            <svg width="128" height="128" viewBox="0 0 140 140" fill="none">
+              <circle cx="70" cy="70" r="62" stroke="#B4924A" stroke-width="2" stroke-dasharray="5 5"/>
+              <circle cx="70" cy="70" r="52" fill="#203150" stroke="#E6B85C" stroke-width="2.5"/>
+              <text x="70" y="64" text-anchor="middle" fill="#F1D392" font-family="Fraunces,Georgia,serif" font-size="38" font-weight="700">7</text>
+              <text x="70" y="84" text-anchor="middle" fill="#FFFDF8" font-family="Source Sans 3,sans-serif" font-size="13" font-weight="700" letter-spacing="2">DIAS</text>
+              <text x="70" y="102" text-anchor="middle" fill="#E8DFCA" font-family="Source Sans 3,sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.4">GARANTIA</text>
+            </svg>
+          </div>
+          <div>
+            <h2>Baixe, imprima a primeira ficha e decida com calma</h2>
+            <p>O link chega no seu e-mail logo após a confirmação do pagamento. Você tem 7 dias corridos para abrir o material, imprimir e testar na mesa com a criança. Se perceber que não combinou com a sua rotina, basta acionar o suporte e devolvemos o valor integral.</p>
+            <div class="tmeta"><span>• Entrega digital por e-mail</span><span>• Nada vai pelo correio</span><span>• Reembolso integral em 7 dias</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Para quem é / não é -->
+    <section class="sec sec-alt">
+      <div class="wrap">
+        <div class="sec-head rev">
+          <p class="eyebrow">Transparência</p>
+          <h2>Para quem funciona — e para quem não é</h2>
+          <p class="lead">Clareza antes da compra evita frustração depois.</p>
+        </div>
+        <div class="fit">
+          <article class="fcard yes rev">
+            <h3>Combina com você se…</h3>
+            <ul class="flist">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Quer uma alternativa concreta às telas usando papel A4 e lápis que já tem em casa.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gosta da ideia de apresentar arte do Brasil e do mundo em conversas leves.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Convive com criança de 4 a 10 anos que trava quando precisa desenhar do zero.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>É avó, tia ou professora buscando atividade pronta para imprimir para a turma ou irmãos.</span></li>
+            </ul>
+          </article>
+          <article class="fcard no rev">
+            <h3>Talvez não seja para você se…</h3>
+            <ul class="flist">
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Procura livro físico encadernado entregue pelo correio. (Tudo aqui é PDF digital.)</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Quer personagens de desenho animado ou modas passageiras da TV.</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Espera promessa de nota escolar garantida. (O foco é tempo sem tela, conversa, repertório e autonomia.)</span></li>
+              <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg><span>Não tem acesso a impressora em casa, na escola ou em gráfica rápida.</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. FAQ -->
+    <section id="faq" class="sec">
+      <div class="wrap">
+        <div class="sec-head rev">
+          <p class="eyebrow">Perguntas frequentes</p>
+          <h2>Dúvidas antes de garantir o seu</h2>
+        </div>
+        <div class="faqs rev">
+          <details class="fq"><summary><span>Preciso de impressora colorida?</span><svg class="fplus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="fq-a">A colorida facilita ver o quadro original e a legenda direto no papel, mas em preto e branco também funciona: imprima o desenho numerado e abra a obra colorida na tela do celular ou computador enquanto a criança pinta.</div></details>
+          <details class="fq"><summary><span>Qual papel e quais lápis funcionam melhor?</span><svg class="fplus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="fq-a">Sulfite A4 comum (75 g ou 90 g) resolve muito bem com lápis de cor e giz de cera. Para canetinha ou tinta, papel mais encorpado (120 g a 180 g) evita ondular e fica mais firme na parede.</div></details>
+          <details class="fq"><summary><span>Funciona para irmãos de idades diferentes?</span><svg class="fplus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="fq-a">Sim. De 4 a 6 anos o adulto lê a história e aponta os números; de 7 a 10 anos a criança lê, escolhe a obra e pinta com autonomia. Você imprime cópias diferentes ou repetidas para cada um sem custo adicional.</div></details>
+          <details class="fq"><summary><span>E se a criança errar a cor ou rasgar a folha?</span><svg class="fplus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="fq-a">Basta imprimir uma folha nova — os arquivos continuam salvos com você. Trocar uma cor por escolha própria também vale: a legenda ajuda a começar sem insegurança, mas não engessa a criatividade.</div></details>
+          <details class="fq"><summary><span>Sou professora. Posso imprimir para a turma?</span><svg class="fplus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="fq-a">Pode imprimir cópias para usar em sala com a sua turma, aproveitando a história curta e os fatos curiosos na roda de conversa. Apenas não é permitido revender nem distribuir os arquivos PDF em grupos ou sites externos.</div></details>
+          <details class="fq"><summary><span>É assinatura ou cobrança mensal?</span><svg class="fplus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="fq-a">Não. Tanto Só as Obras (R$ 37) quanto o Kit Completo do Ateliê (R$ 67) têm pagamento único, sem mensalidade e sem renovação automática.</div></details>
+          <details class="fq"><summary><span>Como funciona o Retrato no Quadro?</span><svg class="fplus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="fq-a">Esse extra faz parte exclusivamente do Kit Completo do Ateliê e é produzido sob demanda. Logo após a compra você recebe as instruções explicando como enviar a foto da criança, escolher o quadro e consultar o prazo informado para a entrega.</div></details>
+          <details class="fq"><summary><span>Como recebo os arquivos depois da compra?</span><svg class="fplus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><div class="fq-a">Assim que o pagamento é aprovado (no Pix e no cartão costuma ser rápido), enviamos um e-mail com o link para baixar os PDFs em formato A4. Caso não localize na caixa principal, confira também spam ou promoções.</div></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. CTA final -->
+    <section class="final">
+      <div class="wrap rev">
+        <h2>Pronta para escolher o primeiro quadro da mesa?</h2>
+        <p>100 fichas digitais do mundo e do Brasil, prontas para imprimir em casa quantas vezes quiser. Pagamento único e 7 dias de garantia integral.</p>
+        <a href="#planos" class="btn btn-pri">Ver os planos a partir de R$ 37</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ft">
+    <div class="wrap ft-in">
+      <div class="ft-brand">Cores dos Mestres</div>
+      <div class="ft-links">
+        <a href="mailto:[E-MAIL DE SUPORTE]">[E-MAIL DE SUPORTE]</a>
+        <a href="[LINK POLITICA DE REEMBOLSO]">Política de Reembolso</a>
+        <a href="[LINK PRIVACIDADE]">Política de Privacidade</a>
+      </div>
+      <p class="ft-leg">[NOME DO VENDEDOR / CNPJ] · Produto digital entregue por e-mail em PDF A4. Nada é enviado pelo correio.</p>
+    </div>
+  </footer>
+
+  <!-- 14. CTA fixo mobile -->
+  <div id="sticky" class="sticky" aria-hidden="true">
+    <a href="#planos" class="btn btn-pri">Ver os planos a partir de R$ 37</a>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lb" class="lb" role="dialog" aria-modal="true" aria-labelledby="lb-t">
+    <div class="lb-box">
+      <button type="button" id="lb-x" class="lb-x" aria-label="Fechar prévia">&times;</button>
+      <img id="lb-img" src="" alt="">
+      <div class="lb-info"><h3 id="lb-t"></h3><p id="lb-m"></p></div>
+    </div>
+  </div>
+
+  <script>
+    (function(){
+      const W=[
+        ["001-mona-lisa.jpg","Mona Lisa","Leonardo da Vinci","m"],
+        ["002-noite-estrelada.jpg","A Noite Estrelada","Vincent van Gogh","m"],
+        ["003-girassois.jpg","Girassóis","Vincent van Gogh","m"],
+        ["004-quarto-em-arles.jpg","Quarto em Arles","Vincent van Gogh","m"],
+        ["005-grande-onda.jpg","A Grande Onda de Kanagawa","Katsushika Hokusai","m"],
+        ["006-moca-com-brinco-de-perola.jpg","Moça com Brinco de Pérola","Johannes Vermeer","m"],
+        ["007-o-grito.jpg","O Grito","Edvard Munch","m"],
+        ["008-o-beijo.jpg","O Beijo","Gustav Klimt","m"],
+        ["009-impressao-nascer-do-sol.jpg","Impressão, Nascer do Sol","Claude Monet","m"],
+        ["010-nenufares.jpg","Nenúfares","Claude Monet","m"],
+        ["011-ponte-japonesa.jpg","A Ponte Japonesa","Claude Monet","m"],
+        ["012-aula-de-danca.jpg","A Aula de Dança","Edgar Degas","m"],
+        ["013-almoco-dos-barqueiros.jpg","O Almoço dos Barqueiros","Pierre-Auguste Renoir","m"],
+        ["014-grande-jatte.jpg","Tarde de Domingo na Grande Jatte","Georges Seurat","m"],
+        ["015-macas-e-laranjas.jpg","Maçãs e Laranjas","Paul Cézanne","m"],
+        ["016-sainte-victoire.jpg","Montanha Sainte-Victoire","Paul Cézanne","m"],
+        ["017-visao-depois-do-sermao.jpg","A Visão Depois do Sermão","Paul Gauguin","m"],
+        ["018-o-sonho.jpg","O Sonho","Henri Rousseau","m"],
+        ["019-composicao-viii.jpg","Composição VIII","Wassily Kandinsky","m"],
+        ["020-composicao-vermelho-azul-amarelo.jpg","Composição em Vermelho, Azul e Amarelo","Piet Mondrian","m"],
+        ["021-tres-musicos.jpg","Três Músicos","Pablo Picasso","m"],
+        ["022-persistencia-da-memoria.jpg","A Persistência da Memória","Salvador Dalí","m"],
+        ["023-autorretrato-com-macaco.jpg","Autorretrato com Macaco","Frida Kahlo","m"],
+        ["024-a-primavera.jpg","A Primavera","Sandro Botticelli","m"],
+        ["025-criacao-de-adao.jpg","A Criação de Adão","Michelangelo","m"],
+        ["026-escola-de-atenas.jpg","A Escola de Atenas","Rafael Sanzio","m"],
+        ["027-as-meninas.jpg","As Meninas","Diego Velázquez","m"],
+        ["028-ronda-noturna.jpg","A Ronda Noturna","Rembrandt","m"],
+        ["029-guarda-sol.jpg","O Guarda-Sol","Francisco de Goya","m"],
+        ["030-chuva-vapor-velocidade.jpg","Chuva, Vapor e Velocidade","J. M. W. Turner","m"],
+        ["031-viajante-mar-de-nevoa.jpg","Viajante Sobre o Mar de Névoa","Caspar David Friedrich","m"],
+        ["032-tocador-de-pifano.jpg","O Tocador de Pífano","Édouard Manet","m"],
+        ["033-no-moulin-rouge.jpg","No Moulin Rouge","Henri de Toulouse-Lautrec","m"],
+        ["034-gato-preto.jpg","O Gato Preto","Théophile Steinlen","m"],
+        ["035-leiteira.jpg","A Leiteira","Johannes Vermeer","m"],
+        ["036-tempestade-mar-da-galileia.jpg","A Tempestade no Mar da Galileia","Rembrandt","m"],
+        ["037-jogadores-de-cartas.jpg","Os Jogadores de Cartas","Paul Cézanne","m"],
+        ["038-cafe-noturno.jpg","Café Noturno","Vincent van Gogh","m"],
+        ["039-autorretrato-1889.jpg","Autorretrato (1889)","Vincent van Gogh","m"],
+        ["040-lirios.jpg","Lírios","Vincent van Gogh","m"],
+        ["041-amendoeira-em-flor.jpg","Amendoeira em Flor","Vincent van Gogh","m"],
+        ["042-filho-do-homem.jpg","O Filho do Homem","René Magritte","m"],
+        ["043-carnaval-do-arlequim.jpg","O Carnaval do Arlequim","Joan Miró","m"],
+        ["044-peixes-vermelhos.jpg","Peixes Vermelhos","Henri Matisse","m"],
+        ["045-eu-e-a-aldeia.jpg","Eu e a Aldeia","Marc Chagall","m"],
+        ["046-peixe-dourado.jpg","Peixe Dourado","Paul Klee","m"],
+        ["047-primavera.jpg","Primavera","Acervo Mundial","m"],
+        ["048-monte-fuji-vermelho.jpg","Monte Fuji Vermelho","Katsushika Hokusai","m"],
+        ["049-ponte-sob-a-chuva.jpg","Ponte Sob a Chuva","Utagawa Hiroshige","m"],
+        ["050-vertumno.jpg","Vertumno","Giuseppe Arcimboldo","m"],
+        ["051-torre-de-babel.jpg","A Torre de Babel","Pieter Bruegel","m"],
+        ["052-cacadores-na-neve.jpg","Caçadores na Neve","Pieter Bruegel","m"],
+        ["053-cesto-de-frutas.jpg","Cesto de Frutas","Caravaggio","m"],
+        ["054-dama-com-arminho.jpg","Dama com Arminho","Leonardo da Vinci","m"],
+        ["055-ultima-ceia.jpg","A Última Ceia","Leonardo da Vinci","m"],
+        ["056-madona-sistina-anjinhos.jpg","Madona Sistina (Anjinhos)","Rafael Sanzio","m"],
+        ["057-lebre-jovem.jpg","Lebre Jovem","Albrecht Dürer","m"],
+        ["058-boulevard-montmartre.jpg","Boulevard Montmartre","Camille Pissarro","m"],
+        ["059-o-berco.jpg","O Berço","Berthe Morisot","m"],
+        ["060-arvore-da-vida.jpg","A Árvore da Vida","Gustav Klimt","m"],
+        ["061-quadrado-negro.jpg","Quadrado Negro","Kazimir Malevich","m"],
+        ["062-ritmo-de-outono.jpg","Ritmo de Outono","Jackson Pollock","m"],
+        ["063-abobora-de-bolinhas.jpg","Abóbora de Bolinhas","Yayoi Kusama","m"],
+        ["064-menina-com-balao.jpg","Menina com Balão","Banksy","m"],
+        ["065-dancarinos-coloridos.jpg","Dançarinos Coloridos","Arte Contemporânea","m"],
+        ["066-abaporu.jpg","Abaporu","Tarsila do Amaral","b"],
+        ["067-operarios.jpg","Operários","Tarsila do Amaral","b"],
+        ["068-antropofagia.jpg","Antropofagia","Tarsila do Amaral","b"],
+        ["069-caipira-picando-fumo.jpg","Caipira Picando Fumo","Almeida Júnior","b"],
+        ["070-leitura.jpg","Leitura","Almeida Júnior","b"],
+        ["071-abacaxi-melancias-e-outras-frutas.jpg","Abacaxi, Melancias e Outras Frutas","Albert Eckhout","b"],
+        ["072-danca-dos-tapuias.jpg","Dança dos Tapuias","Albert Eckhout","b"],
+        ["073-independencia-ou-morte.jpg","Independência ou Morte","Pedro Américo","b"],
+        ["074-primeira-missa-no-brasil.jpg","Primeira Missa no Brasil","Victor Meirelles","b"],
+        ["075-os-retirantes.jpg","Os Retirantes","Candido Portinari","b"],
+        ["076-cafe.jpg","Café","Candido Portinari","b"],
+        ["077-guerra-e-paz.jpg","Guerra e Paz","Candido Portinari","b"],
+        ["078-o-mestico.jpg","O Mestiço","Candido Portinari","b"],
+        ["079-meninos-no-balanco.jpg","Meninos no Balanço","Candido Portinari","b"],
+        ["080-a-boba.jpg","A Boba","Anita Malfatti","b"],
+        ["081-o-homem-amarelo.jpg","O Homem Amarelo","Anita Malfatti","b"],
+        ["082-samba.jpg","Samba","Di Cavalcanti","b"],
+        ["083-cinco-mocas-de-guaratingueta.jpg","Cinco Moças de Guaratinguetá","Di Cavalcanti","b"],
+        ["084-bandeirinhas.jpg","Bandeirinhas","Alfredo Volpi","b"],
+        ["085-fachadas.jpg","Fachadas","Alfredo Volpi","b"],
+        ["086-menino-com-lagartixas.jpg","Menino com Lagartixas","Lasar Segall","b"],
+        ["087-carreteis.jpg","Carretéis","Iberê Camargo","b"],
+        ["088-festa-junina.jpg","Festa Junina","Arte Brasileira","b"],
+        ["089-samba-na-favela.jpg","Samba na Favela","Arte Brasileira","b"],
+        ["090-pescadores.jpg","Pescadores","Arte Brasileira","b"],
+        ["091-jardim-de-burle-marx.jpg","Jardim de Burle Marx","Roberto Burle Marx","b"],
+        ["092-gato-colorido.jpg","Gato Colorido","Arte Brasileira","b"],
+        ["093-vendedor-de-frutas.jpg","Vendedor de Frutas","Arte Brasileira","b"],
+        ["094-paisagem-brasileira.jpg","Paisagem Brasileira","Arte Brasileira","b"],
+        ["095-paisagem-com-engenho.jpg","Paisagem com Engenho","Frans Post","b"],
+        ["096-paisagem-da-serra.jpg","Paisagem da Serra","Arte Brasileira","b"],
+        ["097-arrufos.jpg","Arrufos","Belmiro de Almeida","b"],
+        ["098-ouro-preto.jpg","Ouro Preto","Arte Brasileira","b"],
+        ["099-mural-colorido-sao-paulo.jpg","Mural Colorido de São Paulo","Arte Contemporânea","b"],
+        ["100-a-cuca.jpg","A Cuca","Tarsila do Amaral","b"]
+      ];
+      const PICK=[0,1,2,4,5,7,8,65,68,75,83,99],LIM=12;
+      const gal=document.getElementById("gal"),cnt=document.getElementById("gal-cnt"),tog=document.getElementById("gal-tog"),fbs=document.querySelectorAll(".fbtn");
+      const lb=document.getElementById("lb"),lbI=document.getElementById("lb-img"),lbT=document.getElementById("lb-t"),lbM=document.getElementById("lb-m"),lbX=document.getElementById("lb-x");
+      let flt="all",exp=false;
+
+      function render(){
+        const base=flt==="all"?(exp?W:PICK.map(i=>W[i])):W.filter(x=>x[3]===(flt==="brasil"?"b":"m"));
+        const tot=flt==="all"?W.length:W.filter(x=>x[3]===(flt==="brasil"?"b":"m")).length;
+        const vis=exp?base:base.slice(0,LIM);
+        const frag=document.createDocumentFragment();
+        vis.forEach(([f,t,a,o])=>{
+          const n=f.slice(0,3),br=o==="b",ol=br?"Brasil":"Mundo";
+          const b=document.createElement("button");
+          b.type="button";b.className="acard";
+          b.setAttribute("aria-label",`Ampliar ficha ${n}: ${t}, de ${a}`);
+          b.innerHTML=`<div class="athumb"><img src="img/${f}" width="400" height="300" loading="lazy" alt="Ficha #${n} — ${t}, de ${a}"><span class="orig${br?" br":""}">${ol}</span></div><div class="ameta"><span class="atitle">${t}</span><span class="aart">${a} · #${n}</span></div>`;
+          b.onclick=()=>{lbI.src="img/"+f;lbI.alt=`Ficha #${n}: ${t}, de ${a}`;lbT.textContent=t;lbM.textContent=`${a} · Ficha #${n} · ${ol}`;lb.classList.add("on");lbX.focus();};
+          frag.appendChild(b);
+        });
+        gal.innerHTML="";gal.appendChild(frag);
+        cnt.textContent=`Mostrando ${vis.length} de ${tot} fichas`;
+        tog.style.display=tot<=LIM?"none":"inline-flex";
+        tog.textContent=exp?"Recolher galeria":`Ver as ${tot} fichas`;
+      }
+
+      fbs.forEach(b=>b.onclick=()=>{flt=b.dataset.f;exp=false;fbs.forEach(x=>x.setAttribute("aria-pressed",String(x===b)));render();});
+      tog.onclick=()=>{exp=!exp;render();if(!exp)document.getElementById("colecao").scrollIntoView({behavior:"smooth"});};
+      const cls=()=>{lb.classList.remove("on");lbI.src="";};
+      lbX.onclick=cls;lb.onclick=e=>{if(e.target===lb)cls();};
+      document.addEventListener("keydown",e=>{if(e.key==="Escape"&&lb.classList.contains("on"))cls();});
+      document.querySelectorAll("img[data-fb]").forEach(i=>i.addEventListener("error",function(){if(!this.dataset.t){this.dataset.t="1";this.src=this.dataset.fb;}}));
+      render();
+
+      const rv=document.querySelectorAll(".rev");
+      if("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion:reduce)").matches){
+        const io=new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");o.unobserve(e.target);}}),{threshold:.12,rootMargin:"0px 0px -30px 0px"});
+        rv.forEach(el=>io.observe(el));
+      }else{rv.forEach(el=>el.classList.add("in"));}
+
+      const st=document.getElementById("sticky"),hero=document.querySelector(".hero"),pl=document.getElementById("planos");
+      let ph=false,pv=false;
+      const upd=()=>{const s=ph&&!pv;st.classList.toggle("on",s);st.setAttribute("aria-hidden",String(!s));};
+      if("IntersectionObserver" in window&&hero&&pl){
+        new IntersectionObserver(es=>{ph=!es[0].isIntersecting&&es[0].boundingClientRect.top<0;upd();}).observe(hero);
+        new IntersectionObserver(es=>{pv=es[0].isIntersecting;upd();},{threshold:.1}).observe(pl);
+      }
+    })();
+  </script>
+</body>
+</html>
