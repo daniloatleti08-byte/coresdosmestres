@@ -395,8 +395,8 @@
   }
   .dupla img{
     width:100%;
-    aspect-ratio:3/4;
-    object-fit:cover;
+    aspect-ratio:297/210;
+    object-fit:contain;
     border-radius:10px;
     border:1.5px solid var(--borda);
     cursor:zoom-in;
@@ -404,7 +404,7 @@
   }
   .dupla .recorte-pb{
     position:relative;
-    aspect-ratio:3/4;
+    aspect-ratio:297/210;
     overflow:hidden;
     border-radius:10px;
     border:1.5px solid var(--borda);
@@ -413,7 +413,7 @@
   .dupla .recorte-pb img{
     width:100%;
     height:100%;
-    object-fit:cover;
+    object-fit:contain;
     border:0;
     border-radius:0;
   }
@@ -582,6 +582,7 @@
     box-shadow:var(--sombra);
   }
   .carro .card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+  .carro .card.depo img{aspect-ratio:4/5;object-fit:contain;background:var(--cartao-suave)}
   .carro .card p{padding:12px 14px 14px;font-size:14px;text-align:center;color:var(--texto-suave)}
   .carro .card p b{display:block;font:700 18px 'Fredoka',sans-serif;color:var(--petroleo);margin-bottom:2px}
   .seta{
@@ -1186,7 +1187,7 @@ if (window.CORES_CONFIG.metaPixelId) {
         <div class="dupla">
           <div><div class="recorte-pb"><img src="obras/03-grande-onda-traco.jpg" data-grande="obras/03-grande-onda-traco.jpg" alt="A Grande Onda em traço para colorir" loading="lazy"></div><span>Você imprime</span></div>
           <i>➜</i>
-          <div><img src="obras/03-grande-onda.jpg" alt="A Grande Onda colorida" loading="lazy"><span class="ok">Resultado final</span></div>
+          <div><img src="obras/03-grande-onda-pintada.jpg" data-grande="obras/03-grande-onda-pintada.jpg" alt="Ficha da Grande Onda pintada com lápis de cor por uma criança" loading="lazy"><span class="ok">Pintado com lápis de cor</span></div>
         </div>
       </figure>
 
@@ -1195,7 +1196,7 @@ if (window.CORES_CONFIG.metaPixelId) {
         <div class="dupla">
           <div><div class="recorte-pb"><img src="obras/06-caipira-traco.jpg" data-grande="obras/06-caipira-traco.jpg" alt="Caipira Picando Fumo em traço para colorir" loading="lazy"></div><span>Você imprime</span></div>
           <i>➜</i>
-          <div><img src="obras/06-caipira.jpg" alt="Caipira Picando Fumo colorida" loading="lazy"><span class="ok">Resultado final</span></div>
+          <div><img src="obras/06-caipira-pintada.jpg" data-grande="obras/06-caipira-pintada.jpg" alt="Ficha do Caipira Picando Fumo pintada com lápis de cor por uma criança" loading="lazy"><span class="ok">Pintado com lápis de cor</span></div>
         </div>
       </figure>
 
@@ -1204,7 +1205,7 @@ if (window.CORES_CONFIG.metaPixelId) {
         <div class="dupla">
           <div><div class="recorte-pb"><img src="obras/04-girassois-traco.jpg" data-grande="obras/04-girassois-traco.jpg" alt="Os Girassóis em traço para colorir" loading="lazy"></div><span>Você imprime</span></div>
           <i>➜</i>
-          <div><img src="obras/04-girassois.jpg" alt="Os Girassóis coloridos" loading="lazy"><span class="ok">Resultado final</span></div>
+          <div><img src="obras/04-girassois-pintada.jpg" data-grande="obras/04-girassois-pintada.jpg" alt="Ficha dos Girassóis pintada com lápis de cor por uma criança" loading="lazy"><span class="ok">Pintado com lápis de cor</span></div>
         </div>
       </figure>
     </div>
@@ -1246,30 +1247,29 @@ if (window.CORES_CONFIG.metaPixelId) {
       <figcaption>Imprimiu, pintou com lápis de cor e <span>virou obra de parede</span> (imagem ilustrativa)</figcaption>
     </figure>
 
-    <!-- SUBSTITUA os blocos abaixo assim que coletar prints, fotos e vídeos autorizados dos seus primeiros clientes -->
-    <div class="depo-card">
-      <p class="aspas">“Espaço reservado para relato de mãe ou professora”</p>
-      <div class="depo-slot">📸 Insira aqui a foto enviada por uma cliente real (ex: img/depoimento-cliente-1.jpg)</div>
-      <div class="texto">
-        <p>[Cole aqui o depoimento autorizado destacando entrega rápida, concentração das crianças ou uso em sala de aula.]</p>
+    <div class="carro" data-carro>
+      <button type="button" class="seta esq" aria-label="Anterior">‹</button>
+      <div class="vagao">
+        <div class="card depo">
+          <img src="img/depoimento-ilustrativo-1-mona-lisa.jpg" alt="Criança segurando a ficha da Mona Lisa pintada com lápis de cor" loading="lazy">
+          <p><b>Mona Lisa</b>Leonardo da Vinci, pintada pelas letras</p>
+        </div>
+        <div class="card depo">
+          <img src="img/depoimento-ilustrativo-2-grande-onda.jpg" alt="Criança segurando a ficha da Grande Onda pintada com lápis de cor" loading="lazy">
+          <p><b>A Grande Onda</b>Katsushika Hokusai, pintada pelas letras</p>
+        </div>
+        <div class="card depo">
+          <img src="img/depoimento-ilustrativo-3-girassois.jpg" alt="Criança segurando a ficha dos Girassóis pintada com lápis de cor" loading="lazy">
+          <p><b>Os Girassóis</b>Vincent van Gogh, pintados pelas letras</p>
+        </div>
+        <div class="card depo">
+          <img src="img/depoimento-ilustrativo-4-abaporu.jpg" alt="Criança segurando a ficha do Abaporu pintada com lápis de cor" loading="lazy">
+          <p><b>Abaporu</b>Tarsila do Amaral, pintado pelas letras</p>
+        </div>
       </div>
-      <div class="quem">Nome da cliente · Cidade/UF<small>Publicação autorizada · Substituir antes de anunciar em escala</small></div>
+      <button type="button" class="seta dir" aria-label="Próximo">›</button>
     </div>
-
-    <div class="depo-card">
-      <p class="aspas">“Espaço para vídeo curto mostrando o PDF impresso”</p>
-      <div class="v-depo">
-        🎥 Grave um vídeo vertical (9:16) de 20 a 40s folheando as páginas impressas ou de uma família autorizada e incorpore o link aqui.
-      </div>
-      <div class="quem">Tour pelo material impresso<small>Vídeo próprio aumenta muito a confiança de quem compra pela primeira vez</small></div>
-    </div>
-
-    <div class="depos-prints">
-      <div class="print-slot">💬 Slot 1: print real de WhatsApp ou comentário após a compra</div>
-      <div class="print-slot">💬 Slot 2: print real de elogio sobre qualidade da impressão</div>
-      <div class="print-slot">💬 Slot 3: print real de professora ou mãe contando a reação do filho</div>
-    </div>
-    <p class="fonte-nota">Substitua os espaços acima exclusivamente por relatos reais e autorizados da marca Cores dos Mestres.</p>
+    <p class="ilustr">Imagens ilustrativas</p>
   </section>
 
   <!-- 6. Carrossel de momentos sem tela -->
