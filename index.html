@@ -604,71 +604,40 @@
 
   .ilustr{text-align:center;font-size:12px;color:var(--texto-suave);margin-top:8px}
 
-  /* 7. Grade dos 7 Bônus do Ateliê */
-  .aviso-so-completo{
-    display:table;
-    margin:10px auto 0;
-    background:#fce7e2;
-    border:1.5px solid rgba(217,83,56,.45);
-    color:var(--terracota-esc);
-    font-weight:800;
-    font-size:13px;
-    padding:7px 12px;
-    border-radius:10px;
-    text-align:center;
-  }
-  .aviso-so-completo b{color:var(--petroleo)}
+  /* 7. Kit de atividades — editorial, por momento de uso */
+  .kit-intro{display:grid;gap:14px;margin-top:16px}
+  .kit-intro figure{margin:0;transform:rotate(-1.2deg)}
+  .kit-intro figure img{width:100%;height:auto;border-radius:18px;box-shadow:0 14px 34px rgba(20,61,71,.22);display:block}
+  .kit-intro figcaption{font-size:12.5px;color:var(--texto-suave);text-align:center;margin-top:7px}
+  .kit-intro .kit-texto{align-self:center}
+  .kit-intro .kit-texto p{font-size:15px;line-height:1.55;color:var(--texto);margin:0 0 10px}
+  .kit-intro .kit-texto p b{color:var(--petroleo)}
+  .kit-selo{display:inline-block;background:var(--petroleo);color:var(--branco);font:700 12px 'Fredoka',sans-serif;letter-spacing:.06em;padding:5px 12px;border-radius:99px;margin-bottom:10px}
+  @media(min-width:640px){.kit-intro{grid-template-columns:1.05fr .95fr;align-items:center;gap:22px}}
 
-  .grade7{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:10px;
-    margin-top:16px;
+  .momento{margin-top:26px}
+  .momento-cab{display:flex;align-items:baseline;gap:10px;margin-bottom:12px}
+  .momento-cab .num{font:700 30px/1 'Fredoka',sans-serif;color:var(--ocre)}
+  .momento-cab h3{font-size:20px;color:var(--petroleo);margin:0}
+  .momento-cab span{font-size:13px;color:var(--texto-suave)}
+  .momento-cards{display:grid;gap:10px}
+  @media(min-width:640px){.momento-cards{grid-template-columns:1fr 1fr}.momento-cards .larga{grid-column:1/3}}
+  .ativ{
+    position:relative;overflow:hidden;text-align:left;
+    background:var(--cartao);border:1.5px solid var(--borda);border-radius:18px;
+    padding:16px 15px 14px;box-shadow:var(--sombra);
   }
-  .bn{
-    background:var(--cartao);
-    border:1.5px solid var(--borda);
-    border-radius:16px;
-    padding:13px 11px;
-    display:flex;
-    flex-direction:column;
-    text-align:center;
-    box-shadow:var(--sombra);
-  }
-  .bn:first-child{grid-column:1 / 3;padding:15px 14px}
-  .bn .ico{
-    width:46px;
-    height:46px;
-    margin:0 auto 8px;
-    border-radius:14px;
-    background:var(--ocre-suave);
-    border:1.5px solid rgba(232,168,23,.5);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    font-size:23px;
-  }
-  .bn .nb{font-size:11.5px;font-weight:800;color:var(--terracota);letter-spacing:.05em;text-transform:uppercase}
-  .bn h3{font-size:16.5px;margin-top:2px;text-wrap:balance;color:var(--petroleo)}
-  .bn:first-child h3{font-size:20px}
-  .bn p{font-size:13px;color:var(--texto-suave);margin:5px 0 8px;line-height:1.38}
-  .bn .val{margin-top:auto;font-size:13px;font-weight:800}
-  .bn .val s{color:#8c969a;font-weight:700;margin-right:4px}
-  .bn .val b{color:var(--esmeralda-esc)}
-
-  .soma7{
-    margin-top:14px;
-    background:var(--esmeralda-suave);
-    border:1.5px solid var(--esmeralda);
-    border-radius:12px;
-    padding:11px 12px;
-    text-align:center;
-    font-size:14.5px;
-    font-weight:700;
-    color:var(--petroleo);
-  }
-  .soma7 s{color:#788488}
-  .soma7 b{color:var(--esmeralda-esc)}
+  .ativ::after{content:attr(data-ico);position:absolute;right:-6px;bottom:-14px;font-size:74px;opacity:.10;transform:rotate(-10deg);pointer-events:none}
+  .ativ.tinta{background:var(--ocre-suave);border-color:rgba(232,168,23,.55)}
+  .ativ.verde{background:var(--esmeralda-suave);border-color:rgba(29,122,85,.35)}
+  .ativ .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--terracota-esc);background:rgba(217,83,56,.10);padding:3px 9px;border-radius:99px}
+  .ativ h4{font-size:18px;color:var(--petroleo);margin:8px 0 5px;line-height:1.2;max-width:92%}
+  .ativ p{font-size:13.5px;color:var(--texto-suave);line-height:1.45;margin:0 0 10px;max-width:94%}
+  .ativ .val{font-size:13px;font-weight:800;color:var(--esmeralda-esc)}
+  .ativ .val s{color:#8c969a;font-weight:700;margin-right:5px}
+  .kit-soma{margin-top:22px;text-align:center;font-size:14.5px;color:var(--texto);line-height:1.5}
+  .kit-soma s{color:#788488}
+  .kit-soma b{color:var(--petroleo)}
 
   /* 8. Comparativo de planos e oferta */
   .comp-planos{
@@ -797,25 +766,14 @@
     border:1.5px solid rgba(20,61,71,.15);
     margin-bottom:10px;
   }
-  .vip-grade{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:8px;
-  }
-  .vip-item{
-    background:var(--cartao);
-    border-radius:12px;
-    padding:9px 8px;
-    text-align:center;
-    border:1px solid var(--borda);
-    display:flex;
-    flex-direction:column;
-  }
-  .vip-item i{font-style:normal;font-size:21px;margin-bottom:3px;display:block}
-  .vip-item b{font-size:13px;color:var(--petroleo);line-height:1.2}
-  .vip-item p{font-size:11.5px;color:var(--texto-suave);line-height:1.3;margin:3px 0 6px}
-  .vip-item em{margin-top:auto;font-style:normal;font-size:11.5px;font-weight:800;color:var(--esmeralda-esc)}
-  .vip-item em s{color:#8c969a;font-weight:700;margin-right:3px}
+  .vip-lista{display:grid;gap:0;margin-top:4px}
+  .vip-linha{display:flex;gap:12px;align-items:flex-start;padding:12px 4px;border-top:1px dashed rgba(20,61,71,.18);text-align:left}
+  .vip-linha:first-child{border-top:0}
+  .vip-linha i{font-style:normal;font-size:24px;flex:none;width:44px;height:44px;border-radius:14px;background:var(--cartao);border:1.5px solid var(--borda);display:flex;align-items:center;justify-content:center}
+  .vip-linha b{font-size:15px;color:var(--petroleo);display:block;line-height:1.2}
+  .vip-linha p{font-size:13px;color:var(--texto-suave);line-height:1.4;margin:3px 0 4px}
+  .vip-linha em{font-style:normal;font-size:12.5px;font-weight:800;color:var(--esmeralda-esc)}
+  .vip-linha em s{color:#8c969a;font-weight:700;margin-right:4px}
 
   .conta-final{
     margin-top:12px;
@@ -1344,76 +1302,84 @@ if (window.CORES_CONFIG.metaPixelId) {
     <p class="ilustr">Imagens ilustrativas</p>
   </section>
 
-  <!-- 7. Os 7 Bônus Exclusivos do Ateliê (totalmente novos!) -->
+  <!-- 7. Kit de atividades da Galeria Completa (organizado por momento de uso) -->
   <section class="bg-alt">
-    <span class="etiqueta-sec">Bônus exclusivos da Galeria Completa</span>
-    <h2 class="titulo"><em>7 bônus do ateliê</em> inclusos sem custo extra</h2>
-    <p class="aviso-so-completo">⚠️ Não acompanham a Edição Essencial (R$ 37). Liberados apenas na <b>Galeria Completa (R$ 67)</b>.</p>
+    <span class="etiqueta-sec">Só na Galeria Completa</span>
+    <h2 class="titulo">Depois de pintar, <em>a brincadeira continua</em></h2>
 
-    <figure class="foto-destaque">
-      <img src="img/poster-7bonus.jpg" alt="Apresentação visual dos 7 bônus do ateliê: checklist, roda de cores, jogo da memória, moldura recortável, diário de estrelas, cartões de desafios e troféu com selo" loading="lazy">
-      <figcaption>Do checklist às molduras: <span>tudo pronto para imprimir em casa</span></figcaption>
-    </figure>
-
-    <div class="grade7">
-      <div class="bn">
-        <div class="ico">✅</div>
-        <span class="nb">Bônus 1</span>
-        <h3>Checklist das 10 Primeiras Obras</h3>
-        <p>Uma trilha simples com metas para marcar cada quadro concluído e criar o hábito criativo longe das telas desde o primeiro dia.</p>
-        <div class="val"><s>R$ 29</s> <b>Incluso na Completa</b></div>
-      </div>
-
-      <div class="bn">
-        <div class="ico">🎨</div>
-        <span class="nb">Bônus 2</span>
-        <h3>Roda das Misturas de Cores</h3>
-        <p>Guia visual prático mostrando como combinar tons primários e criar novas paletas com lápis ou tinta.</p>
-        <div class="val"><s>R$ 27</s> <b>Grátis</b></div>
-      </div>
-
-      <div class="bn">
-        <div class="ico">🧩</div>
-        <span class="nb">Bônus 3</span>
-        <h3>Jogo da Memória dos Pintores</h3>
-        <p>Cartas coloridas para recortar e brincar reconhecendo cavaletes, pincéis, paletas e tintas.</p>
-        <div class="val"><s>R$ 32</s> <b>Grátis</b></div>
-      </div>
-
-      <div class="bn">
-        <div class="ico">🖼️</div>
-        <span class="nb">Bônus 4</span>
-        <h3>Molduras de Papel Recortáveis</h3>
-        <p>Molduras ornamentadas no estilo de galeria para destacar as pinturas favoritas no quarto ou na sala.</p>
-        <div class="val"><s>R$ 29</s> <b>Grátis</b></div>
-      </div>
-
-      <div class="bn">
-        <div class="ico">⭐</div>
-        <span class="nb">Bônus 5</span>
-        <h3>Diário de Estrelas do Artista</h3>
-        <p>Folha de registro para a criança avaliar cada pintura concluída e acompanhar a própria evolução.</p>
-        <div class="val"><s>R$ 24</s> <b>Grátis</b></div>
-      </div>
-
-      <div class="bn">
-        <div class="ico">🃏</div>
-        <span class="nb">Bônus 6</span>
-        <h3>Cartões de Desafios Rápidos</h3>
-        <p>Cartinhas ilustradas com perguntas curtas para puxar conversa divertida durante a hora de colorir.</p>
-        <div class="val"><s>R$ 29</s> <b>Grátis</b></div>
-      </div>
-
-      <div class="bn">
-        <div class="ico">🏆</div>
-        <span class="nb">Bônus 7</span>
-        <h3>Troféu de Papel e Selo de Honra</h3>
-        <p>Troféu dobrável e selo dourado para recortar, montar e comemorar cada fase vencida.</p>
-        <div class="val"><s>R$ 19</s> <b>Grátis</b></div>
+    <div class="kit-intro">
+      <figure>
+        <img src="img/poster-7bonus.jpg" alt="Materiais ilustrativos do kit de atividades para imprimir" loading="lazy">
+        <figcaption>Kit de atividades para imprimir em casa, junto com as 120 obras</figcaption>
+      </figure>
+      <div class="kit-texto">
+        <span class="kit-selo">KIT DE ATIVIDADES · 7 ITENS</span>
+        <p>As 120 obras são o coração da coleção. O kit é o que acontece <b>antes, durante e depois</b> de cada pintura: um empurrão para começar, jogos para brincar junto e um jeito bonito de celebrar e guardar o que foi feito.</p>
+        <p>Ele acompanha a <b>Galeria Completa (R$ 67)</b> — não vai na Edição Inicial.</p>
       </div>
     </div>
 
-    <div class="soma7">Separados, os 7 bônus somariam <s>R$ 189</s>. Na Galeria Completa, entram <b>sem nenhum acréscimo</b>.</div>
+    <div class="momento">
+      <div class="momento-cab"><span class="num">1</span><h3>Para começar sem travar</h3><span>os primeiros dias</span></div>
+      <div class="momento-cards">
+        <article class="ativ larga" data-ico="🗓️">
+          <span class="tag">Roteiro de estreia</span>
+          <h4>Rota das Primeiras Cores</h4>
+          <p>Sete dias guiados para a primeira semana: uma obra por dia, com uma missão curtinha para observar, pintar pelas letras e contar o que viu. A criança entra no ritmo sem ninguém precisar preparar nada.</p>
+          <div class="val"><s>R$ 23</s> incluso na Completa</div>
+        </article>
+        <article class="ativ tinta" data-ico="📅">
+          <span class="tag">Ano inteiro</span>
+          <h4>52 Semanas com os Mestres</h4>
+          <p>Um calendário de arte para o ano todo: uma obra por semana, para a família ou para a professora nunca ficar sem ideia na hora de imprimir a próxima folha.</p>
+          <div class="val"><s>R$ 25</s> incluso</div>
+        </article>
+        <article class="ativ" data-ico="🎩">
+          <span class="tag">Para vestir</span>
+          <h4>Chapéu de Artista</h4>
+          <p>Molde de boina para colorir, recortar e montar com faixa ajustável. Com o chapéu na cabeça, a hora de pintar vira ritual — e rende a foto da família.</p>
+          <div class="val"><s>R$ 13</s> incluso</div>
+        </article>
+      </div>
+    </div>
+
+    <div class="momento">
+      <div class="momento-cab"><span class="num">2</span><h3>Para brincar junto</h3><span>olhar, recortar, montar</span></div>
+      <div class="momento-cards">
+        <article class="ativ verde" data-ico="🔍">
+          <span class="tag">Jogo de observação</span>
+          <h4>Missões do Olhar Atento</h4>
+          <p>Desafios de procurar e contar dentro das próprias obras: cores escondidas, formas repetidas, personagens no fundo do quadro. Quem acha primeiro, ganha a rodada.</p>
+          <div class="val"><s>R$ 19</s> incluso</div>
+        </article>
+        <article class="ativ" data-ico="🧩">
+          <span class="tag">Recorte e monte</span>
+          <h4>Monte o Quadro</h4>
+          <p>Quebra-cabeças de obras famosas para imprimir, recortar e montar em família — e depois comparar com a versão que a criança pintou pelas letras.</p>
+          <div class="val"><s>R$ 21</s> incluso</div>
+        </article>
+      </div>
+    </div>
+
+    <div class="momento">
+      <div class="momento-cab"><span class="num">3</span><h3>Para celebrar e guardar</h3><span>o orgulho de mostrar</span></div>
+      <div class="momento-cards">
+        <article class="ativ tinta" data-ico="🖼️">
+          <span class="tag">Exposição em casa</span>
+          <h4>Noite de Galeria em Casa</h4>
+          <p>Convites, plaquinhas para identificar cada obra e diploma para transformar a sala numa galeria por uma noite — com a família de visitante.</p>
+          <div class="val"><s>R$ 17</s> incluso</div>
+        </article>
+        <article class="ativ" data-ico="🏅">
+          <span class="tag">Conquistas</span>
+          <h4>Medalhas das Conquistas</h4>
+          <p>Medalhas para recortar e pendurar no peito a cada etapa vencida: primeira obra pronta, semana completa, obra difícil dominada.</p>
+          <div class="val"><s>R$ 15</s> incluso</div>
+        </article>
+      </div>
+    </div>
+
+    <p class="kit-soma">Somando os valores avulsos, o kit sairia por <s>R$ 133</s>.<br>Na Galeria Completa, ele entra <b>sem acréscimo</b> — junto com as 4 coleções de estúdio abaixo.</p>
   </section>
 
   <!-- 8. Oferta e Escolha da Edição -->
@@ -1422,11 +1388,11 @@ if (window.CORES_CONFIG.metaPixelId) {
     <h2 class="titulo">Qual edição combina com <em>a sua casa</em>?</h2>
     <p class="titulo-sub">Pagamento único e acesso vitalício. Veja lado a lado:</p>
 
-    <table class="comp-planos" aria-label="Comparação entre Edição Essencial e Galeria Completa">
+    <table class="comp-planos" aria-label="Comparação entre Edição Inicial e Galeria Completa">
       <thead>
         <tr>
           <th>Conteúdo do arquivo</th>
-          <th>Essencial<br>R$ 37</th>
+          <th>Inicial<br>R$ 37</th>
           <th class="dest">Completa<br>R$ 67</th>
         </tr>
       </thead>
@@ -1437,12 +1403,12 @@ if (window.CORES_CONFIG.metaPixelId) {
           <td class="ok">✓</td>
         </tr>
         <tr>
-          <td>7 bônus do ateliê (roda de cores, jogo, molduras…)</td>
+          <td>Kit de atividades: roteiro de estreia, missões, quebra-cabeças, galeria em casa…</td>
           <td class="no">—</td>
           <td class="ok">✓</td>
         </tr>
         <tr>
-          <td>4 coleções VIP (Traço em Dobro, Mapa, Autorretrato e Álbum)</td>
+          <td>4 coleções de estúdio (Versão para Gente Grande, Diário de Viagem, Você na Moldura e Álbum)</td>
           <td class="no">—</td>
           <td class="ok">✓</td>
         </tr>
@@ -1450,20 +1416,20 @@ if (window.CORES_CONFIG.metaPixelId) {
     </table>
 
     <div id="oferta">
-      <!-- Edição Essencial -->
+      <!-- Edição Inicial -->
       <div class="plano basico">
         <span class="tag-p">OPÇÃO 1 · COLEÇÃO PRINCIPAL</span>
-        <h3>Edição Essencial</h3>
+        <h3>Edição Inicial</h3>
         <ul>
           <li><i>✅</i><span><b>120 obras clássicas</b> para pintar pelas letras</span></li>
           <li><i>✅</i><span>Guia de cores e histórias curtas de cada pintura</span></li>
           <li><i>✅</i><span>Impressão ilimitada em folha A4</span></li>
-          <li class="nao"><i>—</i><span>Sem os 7 bônus do ateliê</span></li>
-          <li class="nao"><i>—</i><span>Sem as 4 coleções VIP de estúdio</span></li>
+          <li class="nao"><i>—</i><span>Sem o kit de atividades (7 itens)</span></li>
+          <li class="nao"><i>—</i><span>Sem as 4 coleções de estúdio</span></li>
         </ul>
 
         <div class="dica-mapa">
-          💡 Se desejar incluir apenas o <b>Mapa-Múndi dos Pintores</b> na Essencial, você pode adicionar no checkout por <b>+ R$ 14,90</b>. Na Galeria Completa abaixo, ele já vai incluso.
+          💡 Quer um gostinho do kit? No checkout dá para acrescentar o <b>Diário de Viagem pelas Artes</b> por <b>+ R$ 12,90</b>. Na Galeria Completa abaixo, ele já vem junto com tudo o resto.
         </div>
 
         <div class="preco-bloco">
@@ -1472,74 +1438,79 @@ if (window.CORES_CONFIG.metaPixelId) {
         </div>
 
         <a class="btn btn-sec" data-link="basico" data-clique="essencial37" data-valor="37" href="#checkout-essencial-37">
-          Escolher a Essencial (R$ 37)
+          Escolher a Inicial (R$ 37)
         </a>
       </div>
 
       <!-- Galeria Completa -->
       <div class="plano completo">
-        <div class="selo-top">⭐ MAIS COMPLETA · 11 EXTRAS INCLUSOS</div>
+        <div class="selo-top">⭐ MAIS COMPLETA · KIT + ESTÚDIO INCLUSOS</div>
         <h3>Galeria Completa</h3>
-        <div class="sub-c">Apenas R$ 30 a mais que a Essencial — levando o ateliê inteiro!</div>
+        <div class="sub-c">Apenas R$ 30 a mais que a Inicial — levando a coleção inteira, com kit e estúdio!</div>
 
         <div class="box-capa">
-          <img src="img/poster-7bonus.jpg" alt="Galeria Completa: 120 obras mais os 7 bônus do ateliê" loading="lazy">
+          <img src="img/poster-7bonus.jpg" alt="Galeria Completa: 120 obras mais o kit de atividades" loading="lazy">
           <b>120 obras para colorir e imprimir</b>
-          <span>+ 7 bônus do ateliê já inclusos</span>
+          <span>+ kit de atividades com 7 itens já incluso</span>
         </div>
 
         <div class="vip-box">
-          <div class="vip-tit">✨ + 4 COLEÇÕES VIP DE ESTÚDIO</div>
+          <div class="vip-tit">✨ + 4 COLEÇÕES DE ESTÚDIO</div>
           <div class="vip-sub">Exclusivas para quem escolhe a Galeria Completa</div>
 
           <div class="vip-capa">
-            <img src="img/poster-4vip.jpg" alt="As 4 coleções VIP de estúdio: Traço em Dobro, Mapa-Múndi dos Pintores, Moldura do Autorretrato e Álbum de Colecionador" loading="lazy">
+            <img src="img/poster-4vip.jpg" alt="As 4 coleções de estúdio: Versão para Gente Grande, Diário de Viagem pelas Artes, Você dentro da Moldura e Meu Álbum de Obras" loading="lazy">
           </div>
 
-          <div class="vip-grade">
-            <div class="vip-item">
+          <div class="vip-lista">
+            <div class="vip-linha">
               <i>🌿</i>
-              <b>Traço em Dobro</b>
-              <p>Folhas mais detalhadas para adultos pintarem junto</p>
-              <em><s>R$ 24,90</s> GRÁTIS</em>
+              <div>
+                <b>Versão para Gente Grande</b>
+                <p>20 obras em traço detalhado e sem letras, para pai, mãe ou avó pintarem lado a lado com a criança.</p>
+                <em><s>R$ 22</s> incluso</em>
+              </div>
             </div>
-
-            <div class="vip-item">
-              <i>🗺️</i>
-              <b>Mapa-Múndi dos Pintores</b>
-              <p>Continentes ilustrados e selos dos artistas</p>
-              <em><s>R$ 14,90</s> GRÁTIS</em>
+            <div class="vip-linha">
+              <i>🧭</i>
+              <div>
+                <b>Diário de Viagem pelas Artes</b>
+                <p>Uma volta pelos países dos grandes pintores: bandeiras para colorir, mapa para completar e carimbos a cada obra terminada.</p>
+                <em><s>R$ 17</s> incluso</em>
+              </div>
             </div>
-
-            <div class="vip-item">
+            <div class="vip-linha">
               <i>🖌️</i>
-              <b>Moldura do Autorretrato</b>
-              <p>Páginas para a criança se desenhar como artista</p>
-              <em><s>R$ 49,90</s> GRÁTIS</em>
+              <div>
+                <b>Você dentro da Moldura</b>
+                <p>Kit personalizado sob demanda: você envia uma foto da criança e recebe moldes de quadros famosos prontos para ela se desenhar dentro da cena.</p>
+                <em><s>R$ 34</s> incluso</em>
+              </div>
             </div>
-
-            <div class="vip-item">
+            <div class="vip-linha">
               <i>📖</i>
-              <b>Álbum de Colecionador</b>
-              <p>Capa e lombada para encadernar todas as pinturas</p>
-              <em><s>R$ 34,90</s> GRÁTIS</em>
+              <div>
+                <b>Meu Álbum de Obras</b>
+                <p>Capa com espaço para o nome, índice das 120 obras e folhas-modelo para encadernar as pinturas e guardar a coleção inteira.</p>
+                <em><s>R$ 28</s> incluso</em>
+              </div>
             </div>
           </div>
 
           <div class="conta-final">
-            <b>Soma real:</b> 120 obras (R$ 37) + 7 bônus (R$ 189) + 4 coleções VIP (R$ 124,60) = <s>R$ 350,60</s>
+            <b>Conta aberta:</b> 120 obras (R$ 37) + kit de atividades (R$ 133) + 4 coleções de estúdio (R$ 101) = <s>R$ 271</s>
           </div>
         </div>
 
         <div class="preco-bloco">
-          <div class="de">De <s>R$ 350,60</s> por apenas</div>
+          <div class="de">De <s>R$ 271</s> por apenas</div>
           <div class="valor">R$ 67</div>
           <div class="info">Pagamento único · Pix ou cartão · Termina em <b class="conta-h" style="color:var(--terracota)">--:--:--</b></div>
         </div>
 
         <a class="btn" data-link="completo" data-clique="completa67" data-valor="67" href="#checkout-completa-67">
           Quero a Galeria Completa (R$ 67) 👉
-          <small>120 obras + 7 bônus + 4 coleções VIP</small>
+          <small>120 obras + kit de atividades + 4 coleções de estúdio</small>
         </a>
 
         <p class="aviso-pdf">📩 Produto digital em PDF enviado por e-mail logo após a confirmação. Nenhum item físico é enviado pelos correios.</p>
@@ -1566,8 +1537,8 @@ if (window.CORES_CONFIG.metaPixelId) {
     </details>
 
     <details>
-      <summary>Qual a diferença entre a Essencial (R$ 37) e a Completa (R$ 67)?</summary>
-      <p>A Essencial traz as 120 obras com letras guiadas com suas histórias. A Completa inclui tudo isso mais os 7 bônus do ateliê (checklist, roda de cores, jogo da memória, molduras, diário, cartões e troféu) e as 4 coleções VIP (Traço em Dobro, Mapa-Múndi dos Pintores, Moldura do Autorretrato e Álbum de Colecionador).</p>
+      <summary>Qual a diferença entre a Inicial (R$ 37) e a Completa (R$ 67)?</summary>
+      <p>A Inicial traz as 120 obras com letras guiadas e suas histórias. A Completa inclui tudo isso mais o kit de atividades de 7 itens (roteiro de estreia, calendário de arte, chapéu de artista, missões de observação, quebra-cabeças, noite de galeria em casa e medalhas) e as 4 coleções de estúdio (Versão para Gente Grande, Diário de Viagem pelas Artes, Você dentro da Moldura e Meu Álbum de Obras).</p>
     </details>
 
     <details>
@@ -1649,14 +1620,14 @@ if (window.CORES_CONFIG.metaPixelId) {
   </div>
 </div>
 
-<!-- Modal Roleta da Paleta (aparece ao clicar na Edição Essencial de R$ 37) -->
+<!-- Modal Roleta da Paleta (aparece ao clicar na Edição Inicial de R$ 37) -->
 <div id="rl-veu"></div>
 <div id="roleta" role="dialog" aria-modal="true" aria-labelledby="rl-tit">
   <button class="rl-x" type="button" aria-label="Fechar">×</button>
   <div class="rl-giro">
     <span class="rl-k">🎨 CONVITE DO ATELIÊ</span>
     <h2 id="rl-tit">Antes de fechar, gire 1 vez grátis</h2>
-    <p class="rl-sub">Você pode liberar um desconto especial para levar a <span class="rl-dest">Galeria Completa</span> com os 11 extras.</p>
+    <p class="rl-sub">Você pode liberar um desconto especial para levar a <span class="rl-dest">Galeria Completa</span> com o kit de atividades e as coleções de estúdio.</p>
     <div class="rl-roda">
       <span class="rl-seta"></span>
       <canvas width="504" height="504" aria-hidden="true"></canvas>
@@ -1668,17 +1639,17 @@ if (window.CORES_CONFIG.metaPixelId) {
     <div class="rl-fogos">🎉🖌️🎉</div>
     <span class="rl-k" style="background:var(--esmeralda)">PRÊMIO LIBERADO</span>
     <h2>Galeria Completa por R$ 47</h2>
-    <p class="rl-sub">Apenas <b>R$ 10 a mais</b> que a Essencial, levando o pacote inteiro:</p>
-    <img class="rl-capa" src="img/poster-7bonus.jpg" alt="Galeria Completa com os 7 bônus do ateliê" loading="lazy">
+    <p class="rl-sub">Apenas <b>R$ 10 a mais</b> que a Inicial, levando o pacote inteiro:</p>
+    <img class="rl-capa" src="img/poster-7bonus.jpg" alt="Galeria Completa com o kit de atividades" loading="lazy">
     <ul class="rl-leva">
       <li>✅ As 120 obras com letras guiadas + histórias</li>
-      <li>✅ Os 7 bônus do ateliê</li>
-      <li>✅ As 4 coleções VIP de estúdio</li>
+      <li>✅ O kit de atividades com 7 itens</li>
+      <li>✅ As 4 coleções de estúdio</li>
     </ul>
     <div class="rl-preco"><s>De R$ 67</s> por <b>R$ 47</b> pagamento único</div>
     <a class="rl-btn rl-ok" data-link="roleta47" data-clique="roleta47" data-valor="47" href="#checkout-completa-47">Liberar a Completa por R$ 47</a>
     <div class="rl-mini">Pix ou cartão · PDF no e-mail · garantia de 7 dias</div>
-    <a class="rl-nao" data-link="basico" data-clique="roleta37" data-valor="37" href="#checkout-essencial-37">Prefiro ficar só com a Essencial (R$ 37)</a>
+    <a class="rl-nao" data-link="basico" data-clique="roleta37" data-valor="37" href="#checkout-essencial-37">Prefiro ficar só com a Inicial (R$ 37)</a>
   </div>
 </div>
 
@@ -2057,7 +2028,7 @@ document.querySelectorAll('[data-carro]').forEach(function(c){
   });
 }catch(e){}})();
 
-/* Roleta da Paleta (ativada ao clicar no botão da Edição Essencial de R$ 37) */
+/* Roleta da Paleta (ativada ao clicar no botão da Edição Inicial de R$ 37) */
 (function(){try{
   var jan = document.getElementById('roleta'), veu = document.getElementById('rl-veu'); if(!jan) return;
   var cv = jan.querySelector('canvas'), cx = cv.getContext('2d');
