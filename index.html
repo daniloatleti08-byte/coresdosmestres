@@ -1076,16 +1076,16 @@
 <script>
 window.CORES_CONFIG = {
   // Seus links reais de checkout (substitua os "#" antes de subir):
-  checkoutBasico37:   '#checkout-essencial-37',
-  checkoutCompleto67: '#checkout-completa-67',
-  checkoutRoleta47:   '#checkout-completa-47',
+  checkoutBasico37:   'https://pay.cakto.com.br/526qzfm',
+  checkoutCompleto67: 'https://pay.cakto.com.br/ao39zah_1555836',
+  checkoutRoleta47:   'https://pay.cakto.com.br/34xm7nk',
   checkoutDownsell19: '#checkout-descoberta-19',
 
   // Pasta onde ficam as suas 120 miniaturas das obras (ex: "obras/" ou "img/obras/")
   pastaObras: 'obras/',
 
   // Rastreamento opcional (deixe vazio "" enquanto não configurar)
-  metaPixelId:   '',
+  metaPixelId:   '1428548336100912',
   clarityId:     '',
   funilEndpoint: '' // Ex: '/ev' se você tiver backend próprio de eventos
 };
@@ -1449,7 +1449,7 @@ if (window.CORES_CONFIG.metaPixelId) {
           <div class="info">Pagamento único · Pix ou cartão</div>
         </div>
 
-        <a class="btn btn-sec" data-link="basico" data-clique="essencial37" data-valor="37" href="#checkout-essencial-37">
+        <a class="btn btn-sec" data-link="basico" data-clique="essencial37" data-valor="37" href="https://pay.cakto.com.br/526qzfm">
           Escolher a Inicial (R$ 37)
         </a>
       </div>
@@ -1520,7 +1520,7 @@ if (window.CORES_CONFIG.metaPixelId) {
           <div class="info">Pagamento único · Pix ou cartão · Termina em <b class="conta-h" style="color:var(--terracota)">--:--:--</b></div>
         </div>
 
-        <a class="btn" data-link="completo" data-clique="completa67" data-valor="67" href="#checkout-completa-67">
+        <a class="btn" data-link="completo" data-clique="completa67" data-valor="67" href="https://pay.cakto.com.br/ao39zah_1555836">
           Quero a Galeria Completa (R$ 67) 👉
           <small>120 obras + kit de atividades + 4 coleções de estúdio</small>
         </a>
@@ -1659,9 +1659,9 @@ if (window.CORES_CONFIG.metaPixelId) {
       <li>✅ As 4 coleções de estúdio</li>
     </ul>
     <div class="rl-preco"><s>De R$ 67</s> por <b>R$ 47</b> pagamento único</div>
-    <a class="rl-btn rl-ok" data-link="roleta47" data-clique="roleta47" data-valor="47" href="#checkout-completa-47">Liberar a Completa por R$ 47</a>
+    <a class="rl-btn rl-ok" data-link="roleta47" data-clique="roleta47" data-valor="47" href="https://pay.cakto.com.br/34xm7nk">Liberar a Completa por R$ 47</a>
     <div class="rl-mini">Pix ou cartão · PDF no e-mail · garantia de 7 dias</div>
-    <a class="rl-nao" data-link="basico" data-clique="roleta37" data-valor="37" href="#checkout-essencial-37">Prefiro ficar só com a Inicial (R$ 37)</a>
+    <a class="rl-nao" data-link="basico" data-clique="roleta37" data-valor="37" href="https://pay.cakto.com.br/526qzfm">Prefiro ficar só com a Inicial (R$ 37)</a>
   </div>
 </div>
 
@@ -1993,12 +1993,14 @@ document.querySelectorAll('[data-carro]').forEach(function(c){
 /* Eventos Meta Pixel (ativados apenas se metaPixelId estiver preenchido) */
 (function(){
   var vc = false;
-  function v(){ if(!vc && window.fbq){ vc = true; fbq('track','ViewContent',{content_name:'Cores dos Mestres',value:37,currency:'BRL'}); } }
-  setTimeout(v, 8000);
-  addEventListener('scroll', function(){ if(scrollY > innerHeight * 1.5) v(); }, { passive: true });
+  function v(){ if(!vc && window.fbq){ vc = true; fbq('track','ViewContent',{content_name:'Cores dos Mestres',content_type:'product',value:37,currency:'BRL'}); } }
+  v();
   document.addEventListener('click', function(e){
     var a = e.target.closest && e.target.closest('a[data-clique]');
-    if(a && window.fbq) fbq('trackCustom','CliqueComprar',{value:+(a.getAttribute('data-valor') || 37),currency:'BRL'});
+    if(a && window.fbq){
+      var valor = +(a.getAttribute('data-valor') || 37);
+      fbq('trackCustom','CliqueComprar',{value:valor,currency:'BRL'});
+    }
   }, true);
 })();
 
