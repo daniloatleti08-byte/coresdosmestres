@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- SUBSTITUA pelo código de verificação do seu domínio na Meta, se utilizar -->
 <!-- <meta name="facebook-domain-verification" content="SEU_CODIGO_AQUI" /> -->
-<title>Cores dos Mestres · 100 obras para colorir e aprender</title>
-<meta name="description" content="100 obras clássicas em PDF para imprimir e colorir pelos números, com histórias curtas dos artistas. Ideal para crianças de 4 a 10 anos.">
+<title>Cores dos Mestres · 120 obras para colorir e aprender</title>
+<meta name="description" content="120 obras clássicas em PDF para imprimir e colorir pelas letras, com histórias curtas dos artistas. Ideal para crianças de 4 a 10 anos.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -59,7 +59,7 @@
 
   /* Proteção básica contra arraste/cópia acidental nas artes */
   img,video{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}
-  #modal100 img,.zoom img{pointer-events:none}
+  #modal120 img,.zoom img{pointer-events:none}
   @media print{img{visibility:hidden}}
 
   /* Moldura principal mobile-first */
@@ -428,7 +428,7 @@
   }
   .dupla .ok{color:var(--esmeralda-esc)}
 
-  .btn-ver100{
+  .btn-ver120{
     display:flex;
     align-items:center;
     justify-content:center;
@@ -443,7 +443,7 @@
     font:800 15.5px 'Plus Jakarta Sans',sans-serif;
     cursor:pointer;
   }
-  .btn-ver100:active{background:rgba(20,61,71,.12)}
+  .btn-ver120:active{background:rgba(20,61,71,.12)}
 
   /* 4. Como funciona em 3 passos */
   .passos{display:grid;gap:12px;margin-top:18px}
@@ -973,8 +973,8 @@
     cursor:pointer;
   }
 
-  /* Modal catálogo das 100 obras */
-  .m100{
+  /* Modal catálogo das 120 obras */
+  .m120{
     position:fixed;
     inset:0;
     z-index:260;
@@ -983,9 +983,9 @@
     align-items:flex-end;
     justify-content:center;
   }
-  .m100.on{display:flex}
-  @media(min-width:600px){.m100{align-items:center}}
-  .m100-caixa{
+  .m120.on{display:flex}
+  @media(min-width:600px){.m120{align-items:center}}
+  .m120-caixa{
     background:var(--creme);
     border:2px solid var(--petroleo);
     width:100%;
@@ -997,15 +997,15 @@
     overflow:hidden;
     box-shadow:0 -10px 36px rgba(13,40,47,.38);
   }
-  @media(min-width:600px){.m100-caixa{border-radius:20px;height:88dvh}}
-  .m100-topo{
+  @media(min-width:600px){.m120-caixa{border-radius:20px;height:88dvh}}
+  .m120-topo{
     padding:12px 14px 10px;
     border-bottom:1px solid var(--borda);
     background:var(--areia);
   }
-  .m100-linha1{display:flex;align-items:center;justify-content:space-between;gap:10px}
-  .m100-linha1 b{font:700 20px 'Fredoka',sans-serif;color:var(--petroleo)}
-  .m100-x{
+  .m120-linha1{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .m120-linha1 b{font:700 20px 'Fredoka',sans-serif;color:var(--petroleo)}
+  .m120-x{
     border:0;
     background:var(--terracota);
     color:var(--branco);
@@ -1015,7 +1015,7 @@
     cursor:pointer;
     flex:none;
   }
-  .m100-busca{
+  .m120-busca{
     width:100%;
     margin-top:8px;
     padding:10px 12px;
@@ -1025,16 +1025,16 @@
     font:600 14.5px 'Plus Jakarta Sans',sans-serif;
     color:var(--texto);
   }
-  .m100-busca::placeholder{color:#818c90}
-  .m100-filtros{
+  .m120-busca::placeholder{color:#818c90}
+  .m120-filtros{
     display:flex;
     gap:6px;
     overflow-x:auto;
     padding-top:8px;
     scrollbar-width:none;
   }
-  .m100-filtros::-webkit-scrollbar{display:none}
-  .m100-filtros button{
+  .m120-filtros::-webkit-scrollbar{display:none}
+  .m120-filtros button{
     flex:none;
     border:1.5px solid var(--petroleo);
     background:transparent;
@@ -1044,15 +1044,15 @@
     border-radius:99px;
     cursor:pointer;
   }
-  .m100-filtros button.ativo{background:var(--petroleo);color:var(--branco)}
-  .m100-corpo{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:12px}
-  .m100-qtd{font-size:13px;font-weight:800;color:var(--texto-suave);margin-bottom:8px;text-align:center}
+  .m120-filtros button.ativo{background:var(--petroleo);color:var(--branco)}
+  .m120-corpo{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:12px}
+  .m120-qtd{font-size:13px;font-weight:800;color:var(--texto-suave);margin-bottom:8px;text-align:center}
   .g3c{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 8px}
   .g3c figure{margin:0}
   .g3c img{width:100%;aspect-ratio:538/380;object-fit:cover;border-radius:8px;border:1px solid var(--borda);background:var(--cartao)}
   .g3c figcaption{font-size:11.5px;line-height:1.25;text-align:center;margin-top:4px;color:var(--petroleo);font-weight:700}
   .g3c figcaption small{display:block;font-weight:600;color:var(--terracota);font-size:10.5px;margin-top:1px}
-  .m100-pe{padding:10px 14px 14px;border-top:1px solid var(--borda);background:var(--areia)}
+  .m120-pe{padding:10px 14px 14px;border-top:1px solid var(--borda);background:var(--areia)}
 
   /* Modal Roleta da Paleta */
   #rl-veu{position:fixed;inset:0;background:rgba(13,40,47,.82);z-index:9996;display:none}
@@ -1122,7 +1122,7 @@ window.CORES_CONFIG = {
   checkoutRoleta47:   '#checkout-completa-47',
   checkoutDownsell19: '#checkout-descoberta-19',
 
-  // Pasta onde ficam as suas 100 miniaturas das obras (ex: "obras/" ou "img/obras/")
+  // Pasta onde ficam as suas 120 miniaturas das obras (ex: "obras/" ou "img/obras/")
   pastaObras: 'obras/',
 
   // Rastreamento opcional (deixe vazio "" enquanto não configurar)
@@ -1152,11 +1152,11 @@ if (window.CORES_CONFIG.metaPixelId) {
   <!-- 1. Dobra principal -->
   <section class="heroi">
     <div class="pill-idade">🎨 COLEÇÃO EM PDF · 4 A 10 ANOS</div>
-    <h1>Transforme tardes sem tela em um <span>ateliê de grandes mestres</span> — colorindo <strong>100 obras clássicas</strong></h1>
-    <p class="lead">Cada folha combina pintura guiada por números com a paleta correta e curiosidades rápidas para a criança descobrir a história da arte brincando.</p>
+    <h1>Transforme tardes sem tela em um <span>ateliê de grandes mestres</span> — colorindo <strong>120 obras clássicas</strong></h1>
+    <p class="lead">Cada folha combina pintura guiada por letras com a paleta correta e curiosidades rápidas para a criança descobrir a história da arte brincando.</p>
 
     <div class="poster">
-      <img src="img/poster-capa.jpg" alt="Cores dos Mestres: 100 obras para colorir em PDF para imprimir, de 4 a 10 anos" fetchpriority="high">
+      <img src="img/poster-capa.jpg" alt="Cores dos Mestres: 120 obras para colorir em PDF para imprimir, de 4 a 10 anos" fetchpriority="high">
     </div>
 
     <ul class="lista-ok">
@@ -1169,7 +1169,7 @@ if (window.CORES_CONFIG.metaPixelId) {
       Ver planos e liberar acesso 👉
       <small>A partir de R$ 37 · Pagamento único, sem mensalidade</small>
     </a>
-    <button type="button" class="link-simples js-abre100">🔎 Espiar o catálogo das 100 obras</button>
+    <button type="button" class="link-simples js-abre120">🔎 Espiar o catálogo das 120 obras</button>
     <div class="seguro">🔒 Pix ou cartão · Garantia incondicional de 7 dias</div>
   </section>
 
@@ -1190,7 +1190,7 @@ if (window.CORES_CONFIG.metaPixelId) {
       <div class="vs-col sim">
         <h3>Cores dos Mestres</h3>
         <ul>
-          <li><span>✓</span><span>100 pinturas consagradas</span></li>
+          <li><span>✓</span><span>120 pinturas consagradas</span></li>
           <li><span>✓</span><span>Guia de cores + história real</span></li>
           <li><span>✓</span><span>Imprime de novo quando quiser</span></li>
         </ul>
@@ -1198,7 +1198,7 @@ if (window.CORES_CONFIG.metaPixelId) {
     </div>
 
     <div class="quatro">
-      <div><i>🔢</i><b>Guia pelos números</b><small>Cores organizadas por número: qualquer criança acerta de primeira.</small></div>
+      <div><i>🔤</i><b>Guia pelas letras</b><small>Cores organizadas por letra (A a H): qualquer criança acerta de primeira.</small></div>
       <div><i>📚</i><b>História acessível</b><small>Referência colorida e notas curtas sobre quem pintou cada cena.</small></div>
       <div><i>🌍</i><b>Acervo diverso</b><small>Grandes nomes brasileiros e clássicos mundiais reunidos em um só PDF.</small></div>
       <div><i>♻️</i><b>Arquivo vitalício</b><small>Salvo no seu e-mail para reutilizar com irmãos, férias e escola.</small></div>
@@ -1206,14 +1206,14 @@ if (window.CORES_CONFIG.metaPixelId) {
   </section>
 
   <!-- 3. Veja por dentro (conectado às suas miniaturas!) -->
-  <section class="bg-alt" id="galeria-100">
+  <section class="bg-alt" id="galeria-120">
     <span class="etiqueta-sec tc">Por dentro do PDF</span>
-    <h2 class="titulo">Veja como chegam as <em>100 fichas</em> do ateliê</h2>
-    <p class="titulo-sub">De um lado, o traço limpo e numerado. Do outro, a obra de referência, a legenda das cores e um resumo pensado para o olhar infantil.</p>
+    <h2 class="titulo">Veja como chegam as <em>120 fichas</em> do ateliê</h2>
+    <p class="titulo-sub">De um lado, o traço limpo com letras guiadas. Do outro, a obra de referência, a legenda das cores e um resumo pensado para o olhar infantil.</p>
 
     <figure class="foto-destaque">
-      <img src="img/exemplo-ficha.jpg" alt="Ficha A4 aberta sobre a mesa com desenho numerado à esquerda, referência colorida, paleta de 1 a 7 e espaço para anotações à direita" loading="lazy">
-      <figcaption>À esquerda: <span>desenho numerado</span> · À direita: miniatura, paleta e história</figcaption>
+      <img src="img/exemplo-ficha.jpg" alt="Ficha A4 aberta sobre a mesa com desenho com letras guiadas à esquerda, referência colorida, legenda de cores de A a H e espaço para anotações à direita" loading="lazy">
+      <figcaption>À esquerda: <span>desenho com letras guiadas</span> · À direita: miniatura, paleta e história</figcaption>
     </figure>
 
     <p class="dica-zoom">👆 Toque em uma obra da faixa abaixo para ampliar</p>
@@ -1251,7 +1251,7 @@ if (window.CORES_CONFIG.metaPixelId) {
       </figure>
     </div>
 
-    <button type="button" class="btn-ver100 js-abre100">🔎 Abrir o catálogo completo (100 obras com busca)</button>
+    <button type="button" class="btn-ver120 js-abre120">🔎 Abrir o catálogo completo (120 obras com busca)</button>
   </section>
 
   <!-- 4. Como funciona em 3 passos -->
@@ -1273,7 +1273,7 @@ if (window.CORES_CONFIG.metaPixelId) {
       </div>
     </div>
     <div class="nota-idade">
-      🧒 <b>Adapta para idades diferentes?</b> Sim! Entre <b>4 e 6 anos</b>, a criança pinta guiada pelos números junto de um adulto. De <b>7 a 10 anos</b>, já avança com autonomia e explora as histórias dos pintores.
+      🧒 <b>Adapta para idades diferentes?</b> Sim! Entre <b>4 e 6 anos</b>, a criança pinta guiada pelas letras junto de um adulto. De <b>7 a 10 anos</b>, já avança com autonomia e explora as histórias dos pintores.
     </div>
   </section>
 
@@ -1432,7 +1432,7 @@ if (window.CORES_CONFIG.metaPixelId) {
       </thead>
       <tbody>
         <tr>
-          <td>100 obras numeradas + histórias</td>
+          <td>120 obras com letras guiadas + histórias</td>
           <td class="ok">✓</td>
           <td class="ok">✓</td>
         </tr>
@@ -1455,7 +1455,7 @@ if (window.CORES_CONFIG.metaPixelId) {
         <span class="tag-p">OPÇÃO 1 · COLEÇÃO PRINCIPAL</span>
         <h3>Edição Essencial</h3>
         <ul>
-          <li><i>✅</i><span><b>100 obras clássicas</b> para pintar pelos números</span></li>
+          <li><i>✅</i><span><b>120 obras clássicas</b> para pintar pelas letras</span></li>
           <li><i>✅</i><span>Guia de cores e histórias curtas de cada pintura</span></li>
           <li><i>✅</i><span>Impressão ilimitada em folha A4</span></li>
           <li class="nao"><i>—</i><span>Sem os 7 bônus do ateliê</span></li>
@@ -1483,8 +1483,8 @@ if (window.CORES_CONFIG.metaPixelId) {
         <div class="sub-c">Apenas R$ 30 a mais que a Essencial — levando o ateliê inteiro!</div>
 
         <div class="box-capa">
-          <img src="img/poster-7bonus.jpg" alt="Galeria Completa: 100 obras mais os 7 bônus do ateliê" loading="lazy">
-          <b>100 obras para colorir e imprimir</b>
+          <img src="img/poster-7bonus.jpg" alt="Galeria Completa: 120 obras mais os 7 bônus do ateliê" loading="lazy">
+          <b>120 obras para colorir e imprimir</b>
           <span>+ 7 bônus do ateliê já inclusos</span>
         </div>
 
@@ -1527,7 +1527,7 @@ if (window.CORES_CONFIG.metaPixelId) {
           </div>
 
           <div class="conta-final">
-            <b>Soma real:</b> 100 obras (R$ 37) + 7 bônus (R$ 189) + 4 coleções VIP (R$ 124,60) = <s>R$ 350,60</s>
+            <b>Soma real:</b> 120 obras (R$ 37) + 7 bônus (R$ 189) + 4 coleções VIP (R$ 124,60) = <s>R$ 350,60</s>
           </div>
         </div>
 
@@ -1539,7 +1539,7 @@ if (window.CORES_CONFIG.metaPixelId) {
 
         <a class="btn" data-link="completo" data-clique="completa67" data-valor="67" href="#checkout-completa-67">
           Quero a Galeria Completa (R$ 67) 👉
-          <small>100 obras + 7 bônus + 4 coleções VIP</small>
+          <small>120 obras + 7 bônus + 4 coleções VIP</small>
         </a>
 
         <p class="aviso-pdf">📩 Produto digital em PDF enviado por e-mail logo após a confirmação. Nenhum item físico é enviado pelos correios.</p>
@@ -1567,17 +1567,17 @@ if (window.CORES_CONFIG.metaPixelId) {
 
     <details>
       <summary>Qual a diferença entre a Essencial (R$ 37) e a Completa (R$ 67)?</summary>
-      <p>A Essencial traz as 100 obras numeradas com suas histórias. A Completa inclui tudo isso mais os 7 bônus do ateliê (checklist, roda de cores, jogo da memória, molduras, diário, cartões e troféu) e as 4 coleções VIP (Traço em Dobro, Mapa-Múndi dos Pintores, Moldura do Autorretrato e Álbum de Colecionador).</p>
+      <p>A Essencial traz as 120 obras com letras guiadas com suas histórias. A Completa inclui tudo isso mais os 7 bônus do ateliê (checklist, roda de cores, jogo da memória, molduras, diário, cartões e troféu) e as 4 coleções VIP (Traço em Dobro, Mapa-Múndi dos Pintores, Moldura do Autorretrato e Álbum de Colecionador).</p>
     </details>
 
     <details>
-      <summary>Preciso imprimir as 100 páginas de uma vez?</summary>
+      <summary>Preciso imprimir as 120 páginas de uma vez?</summary>
       <p>De forma alguma! Você escolhe e imprime apenas a folha do dia em papel A4 comum. Se a criança rasgar ou quiser testar outras cores, basta reimprimir.</p>
     </details>
 
     <details>
       <summary>Para qual faixa etária funciona melhor?</summary>
-      <p>Foi pensado para crianças de 4 a 10 anos. As mais novas (4 a 6) pintam com orientação usando os números. As maiores (7 a 10) conseguem pintar sozinhas e ler as curiosidades sobre os artistas.</p>
+      <p>Foi pensado para crianças de 4 a 10 anos. As mais novas (4 a 6) pintam com orientação usando as letras. As maiores (7 a 10) conseguem pintar sozinhas e ler as curiosidades sobre os artistas.</p>
     </details>
 
     <details>
@@ -1621,17 +1621,17 @@ if (window.CORES_CONFIG.metaPixelId) {
   </div>
 </div>
 
-<!-- Modal das 100 obras com busca e filtros -->
-<div class="m100" id="modal100" role="dialog" aria-modal="true" aria-label="Catálogo das 100 obras">
-  <div class="m100-caixa">
-    <div class="m100-topo">
-      <div class="m100-linha1">
-        <b>Catálogo das 100 obras</b>
-        <button type="button" class="m100-x" id="fecha100" aria-label="Fechar">✕</button>
+<!-- Modal das 120 obras com busca e filtros -->
+<div class="m120" id="modal120" role="dialog" aria-modal="true" aria-label="Catálogo das 120 obras">
+  <div class="m120-caixa">
+    <div class="m120-topo">
+      <div class="m120-linha1">
+        <b>Catálogo das 120 obras</b>
+        <button type="button" class="m120-x" id="fecha120" aria-label="Fechar">✕</button>
       </div>
-      <input type="search" class="m100-busca" id="busca100" placeholder="Buscar por obra ou artista (ex: Monet, girassol, Brasil)...">
-      <div class="m100-filtros" id="filtros100">
-        <button type="button" data-f="todas" class="ativo">Todas (100)</button>
+      <input type="search" class="m120-busca" id="busca120" placeholder="Buscar por obra ou artista (ex: Monet, girassol, Brasil)...">
+      <div class="m120-filtros" id="filtros120">
+        <button type="button" data-f="todas" class="ativo">Todas (120)</button>
         <button type="button" data-f="fam">Clássicos</button>
         <button type="button" data-f="br">Brasil</button>
         <button type="button" data-f="vg">Van Gogh</button>
@@ -1639,12 +1639,12 @@ if (window.CORES_CONFIG.metaPixelId) {
         <button type="button" data-f="ani">Animais</button>
       </div>
     </div>
-    <div class="m100-corpo">
-      <div class="m100-qtd" id="qtd100">Mostrando 100 obras</div>
-      <div class="g3c" id="grade100"></div>
+    <div class="m120-corpo">
+      <div class="m120-qtd" id="qtd120">Mostrando 120 obras</div>
+      <div class="g3c" id="grade120"></div>
     </div>
-    <div class="m100-pe">
-      <button type="button" class="btn" id="irOferta100">Quero as 100 obras 👉</button>
+    <div class="m120-pe">
+      <button type="button" class="btn" id="irOferta120">Quero as 120 obras 👉</button>
     </div>
   </div>
 </div>
@@ -1671,7 +1671,7 @@ if (window.CORES_CONFIG.metaPixelId) {
     <p class="rl-sub">Apenas <b>R$ 10 a mais</b> que a Essencial, levando o pacote inteiro:</p>
     <img class="rl-capa" src="img/poster-7bonus.jpg" alt="Galeria Completa com os 7 bônus do ateliê" loading="lazy">
     <ul class="rl-leva">
-      <li>✅ As 100 obras numeradas + histórias</li>
+      <li>✅ As 120 obras com letras guiadas + histórias</li>
       <li>✅ Os 7 bônus do ateliê</li>
       <li>✅ As 4 coleções VIP de estúdio</li>
     </ul>
@@ -1746,113 +1746,133 @@ document.querySelectorAll('[data-carro]').forEach(function(c){
 })();
 
 /* ======================================================================
-   LISTA DAS 100 OBRAS (SUBSTITUA PELOS NOMES REAIS DAS SUAS MINIATURAS!)
+   LISTA DAS 120 OBRAS (SUBSTITUA PELOS NOMES REAIS DAS SUAS MINIATURAS!)
    Formato: ['nome-do-arquivo-sem-.jpg', 'Título da Obra', 'Artista', 'tags']
    Tags válidas: fam | br | vg | mn | ani
    ====================================================================== */
 (function(){
   var pasta = (window.CORES_CONFIG && window.CORES_CONFIG.pastaObras) || 'obras/';
   var OBRAS = [
-    ['01-noite-estrelada','A Noite Estrelada','Vincent van Gogh','fam vg'],
-    ['02-mona-lisa','Mona Lisa','Leonardo da Vinci','fam'],
-    ['03-grande-onda','A Grande Onda de Kanagawa','Katsushika Hokusai','fam'],
-    ['04-girassois','Os Girassóis','Vincent van Gogh','fam vg'],
-    ['05-ponte-japonesa','A Ponte Japonesa','Claude Monet','fam mn'],
-    ['06-caipira','Caipira Picando Fumo','Almeida Júnior','br'],
-    ['07-frutas-brasil','Abacaxi, Melancias e Outras Frutas','Albert Eckhout','br'],
-    ['08-pernambuco','Paisagem em Pernambuco','Frans Post','br'],
-    ['09-independencia','Independência ou Morte!','Pedro Américo','fam br'],
-    ['10-floresta-virgem','Floresta Virgem','Johann Moritz Rugendas','br'],
-    ['11-violeiro','O Violeiro','Almeida Júnior','br'],
-    ['12-leitura','Leitura','Almeida Júnior','br'],
-    ['13-amolacao','Amolação Interrompida','Almeida Júnior','br'],
-    ['14-primeira-missa','Primeira Missa no Brasil','Victor Meirelles','br'],
-    ['15-cabral','Desembarque de Cabral','Oscar Pereira da Silva','br'],
-    ['16-varzea-carmo','Inundação da Várzea do Carmo','Benedito Calixto','br'],
-    ['17-marinha-barco','Marinha com Barco','Giovanni Battista Castagneto','br'],
-    ['18-natureza-morta','Natureza-Morta','Pedro Alexandrino','br'],
-    ['19-frutas-estevao','Natureza-Morta com Frutas','Estêvão Silva','br'],
-    ['20-baia-guanabara','Vista da Baía de Guanabara','Nicolau Facchinetti','br'],
-    ['21-tamandua','Paisagem com Tamanduá','Frans Post','br ani'],
-    ['22-aboboras','Natureza-Morta com Abóboras','Albert Eckhout','br'],
-    ['23-borboleta','Metamorfose de uma Borboleta','Maria Sibylla Merian','br ani'],
-    ['24-ventania','Ventania','Antônio Parreiras','br'],
-    ['25-rio-janeiro','Vista do Rio de Janeiro','Johann Moritz Rugendas','br'],
-    ['26-ceifa','Ceifa','Pedro Weingärtner','br'],
-    ['27-serra','Paisagem da Serra','Batista da Costa','br'],
-    ['28-brinco-perola','Moça com Brinco de Pérola','Johannes Vermeer','fam'],
-    ['29-leiteira','A Leiteira','Johannes Vermeer','fam'],
-    ['30-arminho','Dama com Arminho','Leonardo da Vinci','ani'],
-    ['31-lebre','Lebre Jovem','Albrecht Dürer','ani'],
-    ['32-rinoceronte','O Rinoceronte','Albrecht Dürer','ani'],
-    ['33-jogos-infantis','Jogos Infantis','Pieter Bruegel, o Velho',''],
-    ['34-neve','Caçadores na Neve','Pieter Bruegel, o Velho',''],
-    ['35-babel','A Torre de Babel','Pieter Bruegel, o Velho',''],
-    ['36-verao','Verão','Giuseppe Arcimboldo',''],
-    ['37-as-meninas','As Meninas','Diego Velázquez','fam'],
-    ['38-arnolfini','O Casal Arnolfini','Jan van Eyck',''],
-    ['39-anjinhos','Os Anjinhos da Madona Sistina','Rafael','fam'],
-    ['40-fuji','Fuji Vermelho','Katsushika Hokusai',''],
-    ['41-chuva-ponte','Chuva Súbita na Ponte Ohashi','Utagawa Hiroshige',''],
-    ['42-galo','Galo e Galinha','Ito Jakuchu','ani'],
-    ['43-flamingo','Flamingo','John James Audubon','ani'],
-    ['44-temerario','O Temerário','William Turner',''],
-    ['45-carroca','A Carroça de Feno','John Constable',''],
-    ['46-respigadeiras','As Respigadeiras','Jean-François Millet',''],
-    ['47-angelus','O Ângelus','Jean-François Millet',''],
-    ['48-quarto-arles','O Quarto em Arles','Vincent van Gogh','fam vg'],
-    ['49-cafe-noite','Terraço do Café à Noite','Vincent van Gogh','vg'],
-    ['50-amendoeira','Amendoeira em Flor','Vincent van Gogh','vg'],
-    ['51-iris','Íris','Vincent van Gogh','vg'],
-    ['52-barcos-praia','Barcos de Pesca na Praia','Vincent van Gogh','vg'],
-    ['53-rodano','Noite Estrelada sobre o Ródano','Vincent van Gogh','vg'],
-    ['54-grande-jatte','Tarde de Domingo em Grande Jatte','Georges Seurat','fam'],
-    ['55-macas','Natureza-Morta com Maçãs','Paul Cézanne',''],
-    ['56-surpreendido','Surpreendido!','Henri Rousseau','ani'],
-    ['57-cigana','A Cigana Adormecida','Henri Rousseau','ani'],
-    ['58-cavalo-azul','Cavalo Azul','Franz Marc','ani'],
-    ['59-raposas','Raposas','Franz Marc','ani'],
-    ['60-cavalos-azuis','Os Grandes Cavalos Azuis','Franz Marc','ani'],
-    ['61-vaca-amarela','A Vaca Amarela','Franz Marc','fam ani'],
-    ['62-aula-danca','A Aula de Dança','Edgar Degas',''],
-    ['63-bailarinas','Bailarinas Azuis','Edgar Degas',''],
-    ['64-arvore-vida','A Árvore da Vida','Gustav Klimt',''],
-    ['65-o-beijo','O Beijo','Gustav Klimt','fam'],
-    ['66-piano','Duas Meninas ao Piano','Pierre-Auguste Renoir',''],
-    ['67-moulin','Baile no Moulin de la Galette','Pierre-Auguste Renoir',''],
-    ['68-aguas-vivas','Águas-Vivas','Ernst Haeckel','ani'],
-    ['69-beira-mar','Passeio à Beira-Mar','Joaquín Sorolla',''],
-    ['70-sol-nascente','Impressão, Sol Nascente','Claude Monet','fam mn'],
-    ['71-ninfeias','Ninfeias','Claude Monet','mn'],
-    ['72-sombrinha','Mulher com Sombrinha','Claude Monet','mn'],
-    ['73-papoulas','Papoulas','Claude Monet','mn'],
-    ['74-parlamento','O Parlamento de Londres','Claude Monet','mn'],
-    ['75-banho','O Banho da Criança','Mary Cassatt',''],
-    ['76-senecio','Senecio','Paul Klee',''],
-    ['77-castelo-sol','Castelo e Sol','Paul Klee',''],
-    ['78-gotico','Gótico Americano','Grant Wood',''],
-    ['79-quadrados','Quadrados com Círculos','Wassily Kandinsky',''],
-    ['80-composicao-8','Composição VIII','Wassily Kandinsky',''],
-    ['81-mondrian','Composição em Vermelho, Amarelo e Azul','Piet Mondrian','fam'],
-    ['82-broadway','Broadway Boogie Woogie','Piet Mondrian',''],
-    ['83-o-grito','O Grito','Edvard Munch','fam'],
-    ['84-peixinhos','Peixinhos Vermelhos','Henri Matisse','ani'],
-    ['85-jardim-girassois','Jardim com Girassóis','Gustav Klimt',''],
-    ['86-chicote','Estala o Chicote','Winslow Homer',''],
-    ['87-cravo-lirio','Cravo, Lírio, Lírio, Rosa','John Singer Sargent',''],
-    ['88-paris-chuva','Rua de Paris, Dia Chuvoso','Gustave Caillebotte',''],
-    ['89-berco','O Berço','Berthe Morisot',''],
-    ['90-montmartre','Boulevard Montmartre à Noite','Camille Pissarro',''],
-    ['91-morangos','O Ladrão de Morangos','William Morris','ani'],
-    ['92-circulos','Formas Circulares','Robert Delaunay',''],
-    ['93-cartas','Os Jogadores de Cartas','Paul Cézanne',''],
-    ['94-anunciacao','Anunciação','Fra Angelico',''],
-    ['95-vertumno','Vertumno','Giuseppe Arcimboldo',''],
-    ['96-garca','Garça na Neve','Ohara Koson','ani'],
-    ['97-montes-feno','Montes de Feno, Fim do Verão','Claude Monet','mn'],
-    ['98-chapeu-palha','Autorretrato com Chapéu de Palha','Vincent van Gogh','vg'],
-    ['99-ameixeiras','Jardim de Ameixeiras em Kameido','Utagawa Hiroshige',''],
-    ['100-giverny','O Jardim do Artista em Giverny','Claude Monet','mn']
+    ['001-mona-lisa','Mona Lisa','Leonardo da Vinci','fam'],
+    ['002-noite-estrelada','A Noite Estrelada','Vincent van Gogh','fam'],
+    ['003-girassois','Os Girassóis','Vincent van Gogh','fam'],
+    ['004-quarto-em-arles','Quarto em Arles','Vincent van Gogh',''],
+    ['005-grande-onda','A Grande Onda de Kanagawa','Katsushika Hokusai','fam'],
+    ['006-moca-com-brinco-de-perola','Moça com o Brinco de Pérola','Johannes Vermeer','fam'],
+    ['007-o-grito','O Grito','Edvard Munch','fam'],
+    ['008-o-beijo','O Beijo','Gustav Klimt','fam'],
+    ['009-impressao-nascer-do-sol','Impressão, Nascer do Sol','Claude Monet','fam mn'],
+    ['010-nenufares','Nenúfares','Claude Monet','mn'],
+    ['011-ponte-japonesa','A Ponte Japonesa','Claude Monet','fam mn'],
+    ['012-aula-de-danca','A Aula de Dança','Edgar Degas',''],
+    ['013-almoco-dos-barqueiros','Almoço dos Barqueiros','Pierre-Auguste Renoir',''],
+    ['014-grande-jatte','Tarde de Domingo na Ilha de Grande Jatte','Georges Seurat','fam'],
+    ['015-macas-e-laranjas','Natureza-Morta com Maçãs e Laranjas','Paul Cézanne',''],
+    ['016-sainte-victoire','A Montanha Sainte-Victoire','Paul Cézanne',''],
+    ['017-visao-depois-do-sermao','Visão Depois do Sermão','Paul Gauguin',''],
+    ['018-o-sonho','O Sonho','Henri Rousseau',''],
+    ['019-composicao-viii','Composição VIII','Wassily Kandinsky',''],
+    ['020-composicao-vermelho-azul-amarelo','Composição com Vermelho, Azul e Amarelo','Piet Mondrian',''],
+    ['021-tres-musicos','Três Músicos','Pablo Picasso','fam'],
+    ['022-persistencia-da-memoria','A Persistência da Memória','Salvador Dalí','fam'],
+    ['023-autorretrato-com-macaco','Autorretrato com Macaco','Frida Kahlo',''],
+    ['024-a-primavera','A Primavera','Sandro Botticelli','fam'],
+    ['025-criacao-de-adao','A Criação de Adão (as mãos)','Michelangelo','fam'],
+    ['026-escola-de-atenas','A Escola de Atenas','Rafael',''],
+    ['027-as-meninas','As Meninas','Diego Velázquez','fam'],
+    ['028-ronda-noturna','A Ronda Noturna','Rembrandt',''],
+    ['029-guarda-sol','O Guarda-Sol','Francisco de Goya',''],
+    ['030-chuva-vapor-velocidade','Chuva, Vapor e Velocidade','J. M. W. Turner',''],
+    ['031-viajante-mar-de-nevoa','O Viajante sobre o Mar de Névoa','Caspar David Friedrich',''],
+    ['032-tocador-de-pifano','O Tocador de Pífano','Édouard Manet',''],
+    ['033-no-moulin-rouge','No Moulin Rouge','Henri de Toulouse-Lautrec',''],
+    ['034-gato-preto','O Gato Preto (cartaz Chat Noir)','Théophile Steinlen','ani'],
+    ['035-leiteira','A Leiteira','Johannes Vermeer',''],
+    ['036-tempestade-mar-da-galileia','Tempestade no Mar da Galileia','Rembrandt',''],
+    ['037-jogadores-de-cartas','Os Jogadores de Cartas','Paul Cézanne',''],
+    ['038-cafe-noturno','Café Noturno','Vincent van Gogh',''],
+    ['039-autorretrato-1889','Autorretrato (1889)','Vincent van Gogh',''],
+    ['040-lirios','Lírios','Vincent van Gogh',''],
+    ['041-amendoeira-em-flor','Amendoeira em Flor','Vincent van Gogh',''],
+    ['042-filho-do-homem','O Filho do Homem','René Magritte',''],
+    ['043-carnaval-do-arlequim','O Carnaval do Arlequim','Joan Miró',''],
+    ['044-peixes-vermelhos','Peixes Vermelhos','Henri Matisse','ani'],
+    ['045-eu-e-a-aldeia','Eu e a Aldeia','Marc Chagall',''],
+    ['046-peixe-dourado','O Peixe Dourado','Paul Klee','ani'],
+    ['047-primavera','Primavera (cartaz)','Alphonse Mucha',''],
+    ['048-monte-fuji-vermelho','Monte Fuji Vermelho','Katsushika Hokusai','fam'],
+    ['049-ponte-sob-a-chuva','Ponte sob a Chuva','Utagawa Hiroshige',''],
+    ['050-vertumno','Vertumno (rosto de frutas)','Giuseppe Arcimboldo',''],
+    ['051-torre-de-babel','A Torre de Babel','Pieter Bruegel, o Velho',''],
+    ['052-cacadores-na-neve','Caçadores na Neve','Pieter Bruegel, o Velho',''],
+    ['053-cesto-de-frutas','Cesto de Frutas','Caravaggio',''],
+    ['054-dama-com-arminho','Dama com Arminho','Leonardo da Vinci','fam'],
+    ['055-ultima-ceia','A Última Ceia','Leonardo da Vinci',''],
+    ['056-madona-sistina-anjinhos','Madona Sistina (os anjinhos)','Rafael',''],
+    ['057-lebre-jovem','Lebre Jovem','Albrecht Dürer','ani'],
+    ['058-boulevard-montmartre','Boulevard Montmartre à Noite','Camille Pissarro',''],
+    ['059-o-berco','O Berço','Berthe Morisot',''],
+    ['060-arvore-da-vida','A Árvore da Vida','Gustav Klimt',''],
+    ['061-quadrado-negro','Quadrado Negro','Kazimir Malevich',''],
+    ['062-ritmo-de-outono','Ritmo de Outono (respingos)','Jackson Pollock',''],
+    ['063-abobora-de-bolinhas','Abóbora de Bolinhas','Yayoi Kusama','ani'],
+    ['064-menina-com-balao','Menina com Balão','Banksy',''],
+    ['065-dancarinos-coloridos','Dançarinos Coloridos','Keith Haring',''],
+    ['066-abaporu','Abaporu','Tarsila do Amaral','fam br'],
+    ['067-operarios','Operários','Tarsila do Amaral','br'],
+    ['068-antropofagia','Antropofagia','Tarsila do Amaral','br'],
+    ['069-caipira-picando-fumo','Caipira Picando Fumo','Almeida Júnior','fam br'],
+    ['070-leitura','Leitura','Almeida Júnior','br'],
+    ['071-abacaxi-melancias-e-outras-frutas','Abacaxi, Melancias e Outras Frutas','Albert Eckhout','br'],
+    ['072-danca-dos-tapuias','Dança dos Tapuias','Albert Eckhout','br'],
+    ['073-independencia-ou-morte','Independência ou Morte','Pedro Américo','fam br'],
+    ['074-primeira-missa-no-brasil','A Primeira Missa no Brasil','Victor Meirelles','br'],
+    ['075-os-retirantes','Os Retirantes','Candido Portinari','fam br'],
+    ['076-cafe','Café','Candido Portinari','br'],
+    ['077-guerra-e-paz','Guerra e Paz (painel da Paz)','Candido Portinari','br'],
+    ['078-o-mestico','O Mestiço','Candido Portinari','br'],
+    ['079-meninos-no-balanco','Meninos no Balanço','Candido Portinari','br'],
+    ['080-a-boba','A Boba','Anita Malfatti','br'],
+    ['081-o-homem-amarelo','O Homem Amarelo','Anita Malfatti','br'],
+    ['082-samba','Samba','Di Cavalcanti','br'],
+    ['083-cinco-mocas-de-guaratingueta','Cinco Moças de Guaratinguetá','Di Cavalcanti','br'],
+    ['084-bandeirinhas','Bandeirinhas','Alfredo Volpi','fam br'],
+    ['085-fachadas','Fachadas','Alfredo Volpi','br'],
+    ['086-menino-com-lagartixas','Menino com Lagartixas','Lasar Segall','br ani'],
+    ['087-carreteis','Carretéis','Iberê Camargo','br'],
+    ['088-festa-junina','Festa Junina','Djanira','br'],
+    ['089-samba-na-favela','Samba na Favela','Heitor dos Prazeres','br'],
+    ['090-pescadores','Pescadores','Carybé','br'],
+    ['091-jardim-de-burle-marx','Jardim de Burle Marx','Roberto Burle Marx','br'],
+    ['092-gato-colorido','Gato Colorido','Romero Britto','br ani'],
+    ['093-vendedor-de-frutas','Vendedor de Frutas','Jean-Baptiste Debret','br'],
+    ['094-paisagem-brasileira','Paisagem Brasileira','Johann Moritz Rugendas','br'],
+    ['095-paisagem-com-engenho','Paisagem com Engenho','Frans Post','br'],
+    ['096-paisagem-da-serra','Paisagem (Serra)','Antônio Parreiras','br'],
+    ['097-arrufos','Arrufos','Belmiro de Almeida','br'],
+    ['098-ouro-preto','Ouro Preto','Alberto da Veiga Guignard','br'],
+    ['099-mural-colorido-sao-paulo','Mural Colorido de São Paulo','Eduardo Kobra','br'],
+    ['100-a-cuca','A Cuca','Tarsila do Amaral','br'],
+    ['101-noite-estrelada-sobre-o-rodano','A Noite Estrelada sobre o Ródano','Vincent van Gogh',''],
+    ['102-terraco-do-cafe-a-noite','Terraço do Café à Noite','Vincent van Gogh',''],
+    ['103-nascimento-de-venus','O Nascimento de Vênus','Sandro Botticelli','fam'],
+    ['104-anunciacao','A Anunciação','Leonardo da Vinci',''],
+    ['105-a-danca','A Dança','Henri Matisse',''],
+    ['106-liberdade-guiando-o-povo','A Liberdade Guiando o Povo','Eugène Delacroix','fam'],
+    ['107-regata-em-argenteuil','Regata em Argenteuil','Claude Monet','mn'],
+    ['108-gare-saint-lazare','A Gare Saint-Lazare','Claude Monet','mn'],
+    ['109-bailarina-de-catorze-anos','Bailarina de Catorze Anos','Edgar Degas',''],
+    ['110-o-pensador','O Pensador','Auguste Rodin','fam'],
+    ['111-retrato-de-madame-x','Retrato de Madame X','John Singer Sargent',''],
+    ['112-o-circo','O Circo','Georges Seurat',''],
+    ['113-kerb','Kerb (Festa Gaúcha)','Pedro Weingärtner','br'],
+    ['114-juventude','Juventude','Eliseu Visconti','br'],
+    ['115-fundacao-de-sao-paulo','Fundação de São Paulo','Antônio Parreiras','br'],
+    ['116-descobrimento-do-brasil','Descobrimento do Brasil','Oscar Pereira da Silva','br'],
+    ['117-batalha-dos-guararapes','Batalha dos Guararapes','Victor Meirelles','br'],
+    ['118-a-fala-do-trono','A Fala do Trono','Pedro Américo','br'],
+    ['119-o-ultimo-tamoio','O Último Tamoio','Rodolfo Amoedo','br'],
+    ['120-vista-do-desterro','Vista do Desterro','Victor Meirelles','br']
   ];
 
   /* Preenche automaticamente a esteira com as 10 primeiras obras em loop contínuo */
@@ -1866,9 +1886,9 @@ document.querySelectorAll('[data-carro]').forEach(function(c){
   }
 
   /* Modal do catálogo com busca e filtros */
-  var modal = document.getElementById('modal100'), grade = document.getElementById('grade100'),
-      busca = document.getElementById('busca100'), qtd = document.getElementById('qtd100'),
-      filtros = document.getElementById('filtros100'), catAtiva = 'todas';
+  var modal = document.getElementById('modal120'), grade = document.getElementById('grade120'),
+      busca = document.getElementById('busca120'), qtd = document.getElementById('qtd120'),
+      filtros = document.getElementById('filtros120'), catAtiva = 'todas';
 
   function norm(t){ return (t || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
   function desenha(){
@@ -1887,7 +1907,7 @@ document.querySelectorAll('[data-carro]').forEach(function(c){
     if(!grade.innerHTML) desenha();
     modal.classList.add('on');
     document.documentElement.classList.add('modal-on');
-    if(window.__cmManda) window.__cmManda('ver100');
+    if(window.__cmManda) window.__cmManda('ver120');
   }
   function fecha(){
     modal.classList.remove('on');
@@ -1895,10 +1915,10 @@ document.querySelectorAll('[data-carro]').forEach(function(c){
       document.documentElement.classList.remove('modal-on');
     }
   }
-  document.querySelectorAll('.js-abre100').forEach(function(b){ b.addEventListener('click', abre); });
-  document.getElementById('fecha100').addEventListener('click', fecha);
+  document.querySelectorAll('.js-abre120').forEach(function(b){ b.addEventListener('click', abre); });
+  document.getElementById('fecha120').addEventListener('click', fecha);
   modal.addEventListener('click', function(e){ if(e.target === modal) fecha(); });
-  document.getElementById('irOferta100').addEventListener('click', function(){
+  document.getElementById('irOferta120').addEventListener('click', function(){
     fecha();
     document.getElementById('escolha-plano').scrollIntoView({ behavior: 'smooth' });
   });
@@ -1938,7 +1958,7 @@ document.querySelectorAll('[data-carro]').forEach(function(c){
   function fechar(){
     atual = null;
     z.classList.remove('on');
-    if(!document.getElementById('modal100').classList.contains('on')){
+    if(!document.getElementById('modal120').classList.contains('on')){
       document.documentElement.classList.remove('modal-on');
     }
   }
@@ -2143,7 +2163,7 @@ document.querySelectorAll('[data-carro]').forEach(function(c){
 ['contextmenu','dragstart'].forEach(function(n){
   document.addEventListener(n, function(e){
     var t = e.target;
-    if(t && t.closest && t.closest('img,video,#modal100,.zoom')) e.preventDefault();
+    if(t && t.closest && t.closest('img,video,#modal120,.zoom')) e.preventDefault();
   }, true);
 });
 </script>
